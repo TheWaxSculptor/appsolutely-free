@@ -1,213 +1,213 @@
 {
   "https://github.com/apache/openoffice": {
-    "stars": 1271,
-    "last_commit": "2026-11-25T20:05:42Z",
+    "stars": 1273,
+    "last_commit": "2026-11-29T05:19:11Z",
     "open_issues": 11
   },
   "https://github.com/storytold/filmcraft": {
-    "stars": 19136,
-    "last_commit": "2026-11-28T05:26:46Z",
-    "open_issues": 2464
+    "stars": 19192,
+    "last_commit": "2026-11-29T04:06:40Z",
+    "open_issues": 2477
   },
   "https://github.com/ONLYOFFICE/DocumentServer": {
-    "stars": 7175,
+    "stars": 7176,
     "last_commit": "2026-11-13T11:49:08Z",
-    "open_issues": 1160
+    "open_issues": 1163
   },
   "https://github.com/penpot/penpot": {
-    "stars": 62844,
-    "last_commit": "2026-11-27T23:59:26Z",
-    "open_issues": 932
+    "stars": 62873,
+    "last_commit": "2026-11-28T20:44:44Z",
+    "open_issues": 938
   },
   "https://github.com/storytold/photocraft": {
-    "stars": 81904,
-    "last_commit": "2026-11-28T05:47:45Z",
-    "open_issues": 5918
+    "stars": 82027,
+    "last_commit": "2026-11-29T05:17:25Z",
+    "open_issues": 6149
   },
   "https://github.com/darktable-org/darktable": {
-    "stars": 13520,
-    "last_commit": "2026-11-28T00:46:43Z",
-    "open_issues": 636
+    "stars": 13525,
+    "last_commit": "2026-11-29T00:46:01Z",
+    "open_issues": 634
   },
   "https://github.com/RawTherapee/RawTherapee": {
-    "stars": 4314,
+    "stars": 4315,
     "last_commit": "2026-11-23T00:43:33Z",
     "open_issues": 1060
   },
   "https://github.com/blender/blender": {
-    "stars": 22639,
-    "last_commit": "2026-11-28T05:16:55Z",
+    "stars": 22741,
+    "last_commit": "2026-11-28T22:12:54Z",
     "open_issues": 0
   },
   "https://github.com/KDE/kdenlive": {
-    "stars": 6206,
-    "last_commit": "2026-11-28T02:14:22Z",
+    "stars": 6215,
+    "last_commit": "2026-11-29T02:13:06Z",
     "open_issues": 0
   },
   "https://github.com/mltframework/shotcut": {
-    "stars": 15819,
+    "stars": 15824,
     "last_commit": "2026-11-26T19:32:01Z",
     "open_issues": 46
   },
   "https://github.com/OpenShot/openshot-qt": {
-    "stars": 6851,
-    "last_commit": "2026-11-28T04:13:22Z",
-    "open_issues": 332
+    "stars": 6855,
+    "last_commit": "2026-11-29T02:38:41Z",
+    "open_issues": 333
   },
   "https://github.com/obsproject/obs-studio": {
-    "stars": 80166,
-    "last_commit": "2026-11-28T00:42:16Z",
-    "open_issues": 1220
+    "stars": 80187,
+    "last_commit": "2026-11-29T00:47:03Z",
+    "open_issues": 1211
   },
   "https://github.com/NatronGitHub/Natron": {
-    "stars": 5780,
-    "last_commit": "2026-11-28T06:00:06Z",
-    "open_issues": 262
+    "stars": 5784,
+    "last_commit": "2026-11-29T05:01:08Z",
+    "open_issues": 272
   },
   "https://github.com/audacity/audacity": {
-    "stars": 19203,
+    "stars": 19210,
     "last_commit": "2026-11-27T17:19:33Z",
     "open_issues": 1963
   },
   "https://github.com/Ardour/ardour": {
-    "stars": 5464,
-    "last_commit": "2026-11-27T00:33:06Z",
+    "stars": 5465,
+    "last_commit": "2026-11-28T12:07:29Z",
     "open_issues": 51
   },
   "https://github.com/LMMS/lmms": {
-    "stars": 10744,
-    "last_commit": "2026-11-27T22:11:15Z",
-    "open_issues": 1507
+    "stars": 10746,
+    "last_commit": "2026-11-29T01:43:36Z",
+    "open_issues": 1506
   },
   "https://github.com/musescore/MuseScore": {
-    "stars": 15502,
+    "stars": 15505,
     "last_commit": "2026-11-27T16:59:31Z",
-    "open_issues": 4517
+    "open_issues": 4521
   },
   "https://github.com/FreeCAD/FreeCAD": {
-    "stars": 35844,
-    "last_commit": "2026-11-27T19:04:35Z",
-    "open_issues": 4073
+    "stars": 35863,
+    "last_commit": "2026-11-28T13:50:26Z",
+    "open_issues": 4091
   },
   "https://github.com/LibreCAD/LibreCAD": {
-    "stars": 6646,
-    "last_commit": "2026-11-27T21:45:28Z",
-    "open_issues": 563
+    "stars": 6645,
+    "last_commit": "2026-11-29T03:32:45Z",
+    "open_issues": 565
   },
   "https://github.com/openscad/openscad": {
-    "stars": 10755,
-    "last_commit": "2026-11-27T02:20:46Z",
-    "open_issues": 823
+    "stars": 10759,
+    "last_commit": "2026-11-29T00:35:29Z",
+    "open_issues": 827
   },
   "https://github.com/VSCodium/vscodium": {
-    "stars": 34302,
+    "stars": 34317,
     "last_commit": "2026-10-31T02:11:53Z",
-    "open_issues": 146
+    "open_issues": 147
   },
   "https://github.com/neovim/neovim": {
-    "stars": 103892,
-    "last_commit": "2026-11-28T05:17:12Z",
-    "open_issues": 1968
+    "stars": 103954,
+    "last_commit": "2026-11-29T05:18:01Z",
+    "open_issues": 1971
   },
   "https://github.com/usebruno/bruno": {
-    "stars": 48623,
+    "stars": 48629,
     "last_commit": "2026-11-27T13:56:34Z",
-    "open_issues": 2013
+    "open_issues": 2014
   },
   "https://github.com/hoppscotch/hoppscotch": {
-    "stars": 81003,
+    "stars": 81012,
     "last_commit": "2026-11-27T13:31:56Z",
-    "open_issues": 928
+    "open_issues": 929
   },
   "https://github.com/coollabsio/coolify": {
-    "stars": 66924,
-    "last_commit": "2026-11-28T00:09:37Z",
-    "open_issues": 57
+    "stars": 67215,
+    "last_commit": "2026-11-28T21:30:23Z",
+    "open_issues": 50
   },
   "https://github.com/supabase/supabase": {
-    "stars": 115499,
-    "last_commit": "2026-11-28T04:58:08Z",
-    "open_issues": 1358
+    "stars": 115580,
+    "last_commit": "2026-11-29T00:25:07Z",
+    "open_issues": 1364
   },
   "https://github.com/appwrite/appwrite": {
-    "stars": 58612,
-    "last_commit": "2026-11-28T04:10:01Z",
-    "open_issues": 631
+    "stars": 58624,
+    "last_commit": "2026-11-29T04:15:36Z",
+    "open_issues": 626
   },
   "https://github.com/keycloak/keycloak": {
-    "stars": 38096,
-    "last_commit": "2026-11-28T06:04:50Z",
-    "open_issues": 3673
+    "stars": 38111,
+    "last_commit": "2026-11-29T03:06:18Z",
+    "open_issues": 3677
   },
   "https://github.com/LibreOffice/core": {
-    "stars": 4715,
-    "last_commit": "2026-11-27T18:54:12Z",
+    "stars": 4719,
+    "last_commit": "2026-11-28T18:10:37Z",
     "open_issues": 2
   },
   "https://github.com/jgraph/drawio": {
-    "stars": 9625,
+    "stars": 9636,
     "last_commit": "2026-11-25T18:47:42Z",
     "open_issues": 29
   },
   "https://github.com/Stirling-Tools/Stirling-PDF": {
-    "stars": 97624,
-    "last_commit": "2026-11-28T02:49:46Z",
-    "open_issues": 465
+    "stars": 97674,
+    "last_commit": "2026-11-29T00:29:18Z",
+    "open_issues": 486
   },
   "https://github.com/torakiki/pdfsam": {
-    "stars": 4687,
+    "stars": 4689,
     "last_commit": "2026-11-19T11:33:17Z",
     "open_issues": 114
   },
   "https://github.com/laurent22/joplin": {
-    "stars": 57382,
-    "last_commit": "2026-11-27T22:15:37Z",
-    "open_issues": 667
+    "stars": 57407,
+    "last_commit": "2026-11-29T02:57:05Z",
+    "open_issues": 671
   },
   "https://github.com/standardnotes/app": {
-    "stars": 6739,
+    "stars": 6741,
     "last_commit": "2026-11-27T18:52:56Z",
     "open_issues": 100
   },
   "https://github.com/AppFlowy-IO/AppFlowy": {
-    "stars": 79678,
+    "stars": 79726,
     "last_commit": "2026-11-15T11:08:51Z",
-    "open_issues": 1058
+    "open_issues": 1060
   },
   "https://github.com/logseq/logseq": {
-    "stars": 45733,
-    "last_commit": "2026-11-28T06:09:21Z",
-    "open_issues": 920
+    "stars": 45743,
+    "last_commit": "2026-11-29T05:35:54Z",
+    "open_issues": 921
   },
   "https://github.com/languagetool-org/languagetool": {
-    "stars": 15314,
-    "last_commit": "2026-11-28T04:11:07Z",
+    "stars": 15313,
+    "last_commit": "2026-11-28T21:13:21Z",
     "open_issues": 2169
   },
   "https://github.com/calcom/cal.com": {
-    "stars": 50441,
+    "stars": 50464,
     "last_commit": "2026-11-13T19:35:07Z",
-    "open_issues": 1679
+    "open_issues": 1684
   },
   "https://github.com/makeplane/plane": {
-    "stars": 63293,
+    "stars": 63343,
     "last_commit": "2026-11-27T09:36:15Z",
-    "open_issues": 1203
+    "open_issues": 1205
   },
   "https://github.com/go-vikunja/vikunja": {
-    "stars": 6198,
-    "last_commit": "2026-11-28T00:06:10Z",
-    "open_issues": 257
+    "stars": 6203,
+    "last_commit": "2026-11-29T00:08:23Z",
+    "open_issues": 259
   },
   "https://github.com/actualbudget/actual": {
-    "stars": 30504,
-    "last_commit": "2026-11-27T23:57:00Z",
-    "open_issues": 173
+    "stars": 30526,
+    "last_commit": "2026-11-28T22:15:46Z",
+    "open_issues": 183
   },
   "https://github.com/firefly-iii/firefly-iii": {
-    "stars": 25356,
-    "last_commit": "2026-11-28T06:15:58Z",
-    "open_issues": 166
+    "stars": 25365,
+    "last_commit": "2026-11-29T03:54:54Z",
+    "open_issues": 149
   },
   "https://github.com/element-hq/element-web": {
     "stars": 13685,
@@ -215,72 +215,72 @@
     "open_issues": 3708
   },
   "https://github.com/RocketChat/Rocket.Chat": {
-    "stars": 46517,
-    "last_commit": "2026-11-28T04:10:33Z",
-    "open_issues": 4482
+    "stars": 46504,
+    "last_commit": "2026-11-29T05:32:51Z",
+    "open_issues": 4493
   },
   "https://github.com/zulip/zulip": {
-    "stars": 26319,
-    "last_commit": "2026-11-27T13:35:03Z",
-    "open_issues": 2070
+    "stars": 26326,
+    "last_commit": "2026-11-29T05:20:47Z",
+    "open_issues": 2076
   },
   "https://github.com/jitsi/jitsi-meet": {
-    "stars": 30303,
+    "stars": 30318,
     "last_commit": "2026-11-27T09:07:51Z",
-    "open_issues": 284
+    "open_issues": 283
   },
   "https://github.com/bitwarden/clients": {
-    "stars": 14349,
-    "last_commit": "2026-11-28T02:12:35Z",
+    "stars": 14350,
+    "last_commit": "2026-11-28T20:59:17Z",
     "open_issues": 1538
   },
   "https://github.com/keepassxreboot/keepassxc": {
-    "stars": 30237,
-    "last_commit": "2026-11-24T16:59:12Z",
-    "open_issues": 1055
+    "stars": 30260,
+    "last_commit": "2026-11-29T04:38:42Z",
+    "open_issues": 1043
   },
   "https://github.com/beemdevelopment/Aegis": {
-    "stars": 13655,
+    "stars": 13666,
     "last_commit": "2026-11-27T12:25:54Z",
-    "open_issues": 120
+    "open_issues": 121
   },
   "https://github.com/ente-io/ente": {
-    "stars": 30582,
-    "last_commit": "2026-11-28T01:30:28Z",
-    "open_issues": 194
+    "stars": 30620,
+    "last_commit": "2026-11-28T17:09:21Z",
+    "open_issues": 197
   },
   "https://github.com/mullvad/mullvadvpn-app": {
-    "stars": 7824,
-    "last_commit": "2026-11-28T05:25:06Z",
-    "open_issues": 164
+    "stars": 7827,
+    "last_commit": "2026-11-29T04:55:33Z",
+    "open_issues": 166
   },
   "https://github.com/nextcloud/server": {
-    "stars": 37654,
-    "last_commit": "2026-11-28T03:35:38Z",
-    "open_issues": 4084
+    "stars": 37671,
+    "last_commit": "2026-11-29T02:34:20Z",
+    "open_issues": 4079
   },
   "https://github.com/syncthing/syncthing": {
-    "stars": 90933,
+    "stars": 90990,
     "last_commit": "2026-11-26T01:03:54Z",
     "open_issues": 404
   },
   "https://github.com/immich-app/immich": {
-    "stars": 120286,
-    "last_commit": "2026-11-28T03:16:09Z",
-    "open_issues": 689
+    "stars": 120385,
+    "last_commit": "2026-11-29T05:00:31Z",
+    "open_issues": 678
   },
   "https://github.com/jellyfin/jellyfin": {
-    "stars": 59842,
+    "stars": 59868,
     "last_commit": "2026-11-27T03:17:34Z",
-    "open_issues": 955
+    "open_issues": 959
   },
   "https://github.com/ip7z/7zip": {
-    "stars": 4626,
+    "stars": 4633,
     "last_commit": "2026-11-07T11:22:53Z",
-    "open_issues": 240
+    "open_issues": 238
   },
   "https://github.com/peazip/PeaZip": {
-    "stars": 8205,
+    "stars": 8211,
     "last_commit": "2026-11-21T11:52:11Z",
     "open_issues": 17
   },
@@ -290,169 +290,169 @@
     "open_issues": 571
   },
   "https://github.com/rustdesk/rustdesk": {
-    "stars": 131873,
-    "last_commit": "2026-11-28T06:16:22Z",
-    "open_issues": 242
+    "stars": 131977,
+    "last_commit": "2026-11-28T13:29:56Z",
+    "open_issues": 244
   },
   "https://github.com/ShareX/ShareX": {
-    "stars": 41434,
-    "last_commit": "2026-11-27T14:36:38Z",
-    "open_issues": 636
+    "stars": 41481,
+    "last_commit": "2026-11-29T00:11:20Z",
+    "open_issues": 650
   },
   "https://github.com/flameshot-org/flameshot": {
-    "stars": 31754,
+    "stars": 31756,
     "last_commit": "2026-11-23T12:11:03Z",
-    "open_issues": 755
+    "open_issues": 760
   },
   "https://github.com/bleachbit/bleachbit": {
-    "stars": 7629,
-    "last_commit": "2026-11-19T20:37:48Z",
+    "stars": 7639,
+    "last_commit": "2026-11-28T11:57:03Z",
     "open_issues": 288
   },
   "https://github.com/metabase/metabase": {
-    "stars": 50635,
-    "last_commit": "2026-11-28T06:16:38Z",
-    "open_issues": 4969
+    "stars": 50656,
+    "last_commit": "2026-11-29T03:39:09Z",
+    "open_issues": 4941
   },
   "https://github.com/apache/superset": {
-    "stars": 75711,
-    "last_commit": "2026-11-28T06:00:54Z",
-    "open_issues": 620
+    "stars": 75729,
+    "last_commit": "2026-11-29T03:50:22Z",
+    "open_issues": 634
   },
   "https://github.com/plausible/analytics": {
-    "stars": 29954,
+    "stars": 29965,
     "last_commit": "2026-11-27T11:13:20Z",
-    "open_issues": 53
+    "open_issues": 54
   },
   "https://github.com/umami-software/umami": {
-    "stars": 40448,
-    "last_commit": "2026-11-28T05:53:22Z",
-    "open_issues": 144
+    "stars": 40470,
+    "last_commit": "2026-11-29T02:50:36Z",
+    "open_issues": 147
   },
   "https://github.com/knadh/listmonk": {
-    "stars": 24489,
-    "last_commit": "2026-11-27T02:15:06Z",
-    "open_issues": 72
+    "stars": 24506,
+    "last_commit": "2026-11-29T02:16:51Z",
+    "open_issues": 60
   },
   "https://github.com/nocodb/nocodb": {
-    "stars": 65627,
-    "last_commit": "2026-11-28T04:28:50Z",
+    "stars": 65640,
+    "last_commit": "2026-11-28T11:29:36Z",
     "open_issues": 222
   },
   "https://github.com/activepieces/activepieces": {
-    "stars": 25761,
-    "last_commit": "2026-11-28T01:04:38Z",
-    "open_issues": 950
+    "stars": 25777,
+    "last_commit": "2026-11-29T00:04:03Z",
+    "open_issues": 955
   },
   "https://github.com/PintaProject/Pinta": {
-    "stars": 4152,
+    "stars": 4153,
     "last_commit": "2026-11-23T03:20:22Z",
     "open_issues": 243
   },
   "https://github.com/excalidraw/excalidraw": {
-    "stars": 136422,
-    "last_commit": "2026-11-27T21:58:20Z",
-    "open_issues": 3627
+    "stars": 136472,
+    "last_commit": "2026-11-28T21:41:28Z",
+    "open_issues": 3630
   },
   "https://github.com/Automattic/simplenote-electron": {
     "stars": 5299,
     "last_commit": "2026-11-27T02:36:53Z",
-    "open_issues": 259
+    "open_issues": 261
   },
   "https://github.com/kanboard/kanboard": {
-    "stars": 9984,
+    "stars": 9986,
     "last_commit": "2026-11-25T18:37:33Z",
-    "open_issues": 143
+    "open_issues": 144
   },
   "https://github.com/photoprism/photoprism": {
-    "stars": 40485,
-    "last_commit": "2026-11-27T12:48:44Z",
-    "open_issues": 457
+    "stars": 40488,
+    "last_commit": "2026-11-28T15:41:59Z",
+    "open_issues": 459
   },
   "https://github.com/xbmc/xbmc": {
-    "stars": 21561,
-    "last_commit": "2026-11-27T21:10:23Z",
-    "open_issues": 630
+    "stars": 21566,
+    "last_commit": "2026-11-29T00:12:59Z",
+    "open_issues": 633
   },
   "https://github.com/microsoft/vscode": {
-    "stars": 195709,
-    "last_commit": "2026-11-28T06:06:46Z",
-    "open_issues": 21906
+    "stars": 195790,
+    "last_commit": "2026-11-29T04:26:35Z",
+    "open_issues": 21982
   },
   "https://github.com/zed-industries/zed": {
-    "stars": 95870,
-    "last_commit": "2026-11-28T02:52:22Z",
-    "open_issues": 3051
+    "stars": 95932,
+    "last_commit": "2026-11-29T02:50:17Z",
+    "open_issues": 3046
   },
   "https://github.com/Kong/insomnia": {
-    "stars": 40201,
+    "stars": 40202,
     "last_commit": "2026-11-27T14:35:39Z",
     "open_issues": 926
   },
   "https://github.com/pocketbase/pocketbase": {
-    "stars": 61586,
+    "stars": 61600,
     "last_commit": "2026-10-26T18:07:11Z",
     "open_issues": 1
   },
   "https://github.com/goauthentik/authentik": {
-    "stars": 26503,
-    "last_commit": "2026-11-28T05:13:33Z",
-    "open_issues": 954
+    "stars": 26508,
+    "last_commit": "2026-11-29T04:45:18Z",
+    "open_issues": 951
   },
   "https://github.com/JuliaLang/julia": {
-    "stars": 49313,
-    "last_commit": "2026-11-28T05:33:26Z",
-    "open_issues": 4387
+    "stars": 49311,
+    "last_commit": "2026-11-29T04:53:09Z",
+    "open_issues": 4384
   },
   "https://github.com/M2Team/NanaZip": {
-    "stars": 16418,
-    "last_commit": "2026-11-24T22:18:05Z",
-    "open_issues": 412
+    "stars": 16430,
+    "last_commit": "2026-11-28T13:41:31Z",
+    "open_issues": 414
   },
   "https://github.com/utmapp/UTM": {
-    "stars": 37106,
+    "stars": 37117,
     "last_commit": "2026-11-18T09:02:56Z",
-    "open_issues": 1029
+    "open_issues": 1035
   },
   "https://github.com/greenshot/greenshot": {
-    "stars": 5294,
+    "stars": 5296,
     "last_commit": "2026-11-24T22:22:35Z",
     "open_issues": 566
   },
   "https://github.com/matomo-org/matomo": {
-    "stars": 22070,
-    "last_commit": "2026-11-27T18:34:41Z",
-    "open_issues": 2384
+    "stars": 22072,
+    "last_commit": "2026-11-29T04:53:32Z",
+    "open_issues": 2387
   },
   "https://github.com/n8n-io/n8n": {
-    "stars": 212351,
-    "last_commit": "2026-11-28T06:10:24Z",
-    "open_issues": 1301
+    "stars": 212407,
+    "last_commit": "2026-11-29T02:39:58Z",
+    "open_issues": 1310
   },
   "https://github.com/ollama/ollama": {
-    "stars": 188342,
-    "last_commit": "2026-11-28T04:13:22Z",
-    "open_issues": 4811
+    "stars": 188436,
+    "last_commit": "2026-11-29T04:18:31Z",
+    "open_issues": 4835
   },
   "https://github.com/janhq/jan": {
-    "stars": 46252,
+    "stars": 46273,
     "last_commit": "2026-11-23T07:01:13Z",
-    "open_issues": 589
+    "open_issues": 588
   },
   "https://github.com/continuedev/continue": {
-    "stars": 36584,
-    "last_commit": "2026-11-27T03:39:02Z",
-    "open_issues": 858
+    "stars": 36589,
+    "last_commit": "2026-11-28T19:29:54Z",
+    "open_issues": 857
   },
   "https://github.com/toeverything/AFFiNE": {
-    "stars": 79557,
-    "last_commit": "2026-11-28T06:13:06Z",
-    "open_issues": 664
+    "stars": 79993,
+    "last_commit": "2026-11-29T04:53:50Z",
+    "open_issues": 661
   },
   "https://github.com/anyproto/anytype-ts": {
-    "stars": 9161,
-    "last_commit": "2026-11-28T03:59:32Z",
-    "open_issues": 236
+    "stars": 9163,
+    "last_commit": "2026-11-28T20:49:14Z",
+    "open_issues": 235
   },
   "https://github.com/mozilla/gecko-dev": {
     "stars": 3683,
@@ -460,49 +460,49 @@
     "open_issues": 0
   },
   "https://github.com/brave/brave-browser": {
-    "stars": 24328,
+    "stars": 24341,
     "last_commit": "2026-11-27T16:03:56Z",
-    "open_issues": 12000
+    "open_issues": 12008
   },
   "https://github.com/KRTirtho/spotube": {
-    "stars": 51008,
+    "stars": 51030,
     "last_commit": "2026-11-26T09:18:59Z",
-    "open_issues": 432
+    "open_issues": 434
   },
   "https://github.com/videolan/vlc": {
-    "stars": 20623,
+    "stars": 20631,
     "last_commit": "2026-11-27T13:51:15Z",
     "open_issues": 2
   },
   "https://github.com/nukeop/nuclear": {
-    "stars": 19026,
-    "last_commit": "2026-11-27T10:34:39Z",
+    "stars": 19029,
+    "last_commit": "2026-11-28T16:35:29Z",
     "open_issues": 8
   },
   "https://github.com/gorhill/uBlock": {
-    "stars": 69797,
-    "last_commit": "2026-11-27T22:28:26Z",
+    "stars": 69825,
+    "last_commit": "2026-11-28T16:22:11Z",
     "open_issues": 15
   },
   "https://github.com/agalwood/motrix": {
-    "stars": 58899,
-    "last_commit": "2026-11-27T18:15:01Z",
+    "stars": 58936,
+    "last_commit": "2026-11-28T16:47:59Z",
     "open_issues": 157
   },
   "https://github.com/HandBrake/HandBrake": {
-    "stars": 25162,
+    "stars": 25163,
     "last_commit": "2026-11-27T08:36:52Z",
-    "open_issues": 300
+    "open_issues": 299
   },
   "https://github.com/godotengine/godot": {
-    "stars": 120981,
+    "stars": 121095,
     "last_commit": "2026-11-26T23:52:18Z",
-    "open_issues": 19148
+    "open_issues": 19156
   },
   "https://github.com/Gnucash/gnucash": {
-    "stars": 4432,
+    "stars": 4430,
     "last_commit": "2026-11-28T02:54:43Z",
-    "open_issues": 48
+    "open_issues": 49
   },
   "https://github.com/taigaio/taiga-front": {
     "stars": 386,
@@ -510,39 +510,39 @@
     "open_issues": 145
   },
   "https://github.com/opf/openproject": {
-    "stars": 17804,
-    "last_commit": "2026-11-28T04:51:10Z",
-    "open_issues": 367
+    "stars": 17836,
+    "last_commit": "2026-11-29T03:36:26Z",
+    "open_issues": 369
   },
   "https://github.com/defold/defold": {
-    "stars": 6497,
-    "last_commit": "2026-11-27T21:37:43Z",
-    "open_issues": 885
+    "stars": 6500,
+    "last_commit": "2026-11-29T04:05:00Z",
+    "open_issues": 890
   },
   "https://github.com/stride3d/stride": {
     "stars": 7975,
-    "last_commit": "2026-11-28T05:14:38Z",
-    "open_issues": 702
+    "last_commit": "2026-11-29T02:42:10Z",
+    "open_issues": 701
   },
   "https://github.com/raysan5/raylib": {
-    "stars": 35817,
+    "stars": 35824,
     "last_commit": "2026-11-27T19:44:54Z",
-    "open_issues": 7
+    "open_issues": 8
   },
   "https://github.com/4ian/GDevelop": {
-    "stars": 29393,
-    "last_commit": "2026-11-27T15:57:54Z",
-    "open_issues": 659
+    "stars": 29429,
+    "last_commit": "2026-11-29T01:44:08Z",
+    "open_issues": 663
   },
   "https://github.com/typst/typst": {
-    "stars": 57483,
+    "stars": 57515,
     "last_commit": "2026-11-27T14:54:37Z",
-    "open_issues": 1356
+    "open_issues": 1358
   },
   "https://github.com/armory3d/armorpaint": {
-    "stars": 5540,
+    "stars": 5539,
     "last_commit": "2026-11-27T20:26:30Z",
-    "open_issues": 84
+    "open_issues": 91
   },
   "https://github.com/voideditor/void": {
     "stars": 28699,
@@ -550,34 +550,34 @@
     "open_issues": 304
   },
   "https://github.com/cline/cline": {
-    "stars": 71956,
-    "last_commit": "2026-11-27T19:44:04Z",
-    "open_issues": 1828
+    "stars": 71977,
+    "last_commit": "2026-11-28T14:56:15Z",
+    "open_issues": 1825
   },
   "https://github.com/Aider-AI/aider": {
-    "stars": 50288,
+    "stars": 50302,
     "last_commit": "2026-05-22T14:02:20Z",
-    "open_issues": 1998
+    "open_issues": 1999
   },
   "https://github.com/errata-ai/vale": {
-    "stars": 6445,
-    "last_commit": "2026-11-27T20:32:25Z",
+    "stars": 6447,
+    "last_commit": "2026-11-28T17:45:02Z",
     "open_issues": 12
   },
   "https://github.com/akaunting/akaunting": {
-    "stars": 10352,
+    "stars": 10353,
     "last_commit": "2026-11-27T01:07:31Z",
     "open_issues": 3
   },
   "https://github.com/Dolibarr/dolibarr": {
-    "stars": 7909,
-    "last_commit": "2026-11-28T01:27:57Z",
-    "open_issues": 1089
+    "stars": 7912,
+    "last_commit": "2026-11-28T23:49:02Z",
+    "open_issues": 1110
   },
   "https://github.com/gristlabs/grist-core": {
     "stars": 12140,
-    "last_commit": "2026-11-28T04:04:57Z",
-    "open_issues": 763
+    "last_commit": "2026-11-28T20:07:09Z",
+    "open_issues": 767
   },
   "https://github.com/teableio/teable": {
     "stars": 22030,
@@ -586,28 +586,28 @@
   },
   "https://github.com/centerofci/mathesar": {
     "stars": 5188,
-    "last_commit": "2026-11-27T23:05:41Z",
+    "last_commit": "2026-11-28T23:05:45Z",
     "open_issues": 315
   },
   "https://github.com/alienator88/Pearcleaner": {
-    "stars": 15207,
+    "stars": 15211,
     "last_commit": "2026-06-22T18:49:18Z",
     "open_issues": 100
   },
   "https://github.com/mattermost/focalboard": {
-    "stars": 26575,
+    "stars": 26576,
     "last_commit": "2026-05-18T16:05:00Z",
     "open_issues": 782
   },
   "https://github.com/Leantime/leantime": {
-    "stars": 12154,
+    "stars": 12158,
     "last_commit": "2026-11-25T16:47:54Z",
-    "open_issues": 287
+    "open_issues": 288
   },
   "https://github.com/mifi/lossless-cut": {
-    "stars": 46491,
+    "stars": 46521,
     "last_commit": "2026-11-25T13:50:45Z",
-    "open_issues": 195
+    "open_issues": 196
   },
   "https://github.com/KlausSchaefers/quant-ux": {
     "stars": 2770,
@@ -615,19 +615,19 @@
     "open_issues": 109
   },
   "https://github.com/alyssaxuu/screenity": {
-    "stars": 19011,
+    "stars": 19013,
     "last_commit": "2026-11-25T16:44:28Z",
     "open_issues": 8
   },
   "https://github.com/wulkano/kap": {
-    "stars": 19442,
+    "stars": 19443,
     "last_commit": "2024-11-12T15:32:40Z",
-    "open_issues": 262
+    "open_issues": 263
   },
   "https://github.com/notepad-plus-plus/notepad-plus-plus": {
-    "stars": 30000,
-    "last_commit": "2026-11-28T02:50:31Z",
-    "open_issues": 2907
+    "stars": 30007,
+    "last_commit": "2026-11-29T04:43:26Z",
+    "open_issues": 2903
   },
   "https://github.com/pulsar-edit/pulsar": {
     "stars": 4211,
@@ -636,136 +636,136 @@
   },
   "https://github.com/revoltchat/frontend": {
     "stars": 788,
-    "last_commit": "2026-11-28T04:21:35Z",
-    "open_issues": 259
+    "last_commit": "2026-11-29T05:36:55Z",
+    "open_issues": 258
   },
   "https://github.com/mastodon/mastodon": {
-    "stars": 50596,
-    "last_commit": "2026-11-28T04:23:29Z",
-    "open_issues": 4626
+    "stars": 50583,
+    "last_commit": "2026-11-29T04:24:05Z",
+    "open_issues": 4634
   },
   "https://github.com/bluesky-social/social-app": {
-    "stars": 18419,
-    "last_commit": "2026-11-26T15:47:08Z",
-    "open_issues": 2458
+    "stars": 18421,
+    "last_commit": "2026-11-28T10:24:49Z",
+    "open_issues": 2461
   },
   "https://github.com/nostr-protocol/nostr": {
-    "stars": 12157,
+    "stars": 12156,
     "last_commit": "2025-06-27T20:23:51Z",
     "open_issues": 64
   },
   "https://github.com/openstreetmap/openstreetmap-website": {
     "stars": 2907,
     "last_commit": "2026-11-27T17:02:53Z",
-    "open_issues": 651
+    "open_issues": 652
   },
   "https://github.com/organicmaps/organicmaps": {
-    "stars": 16173,
-    "last_commit": "2026-11-27T23:55:30Z",
-    "open_issues": 3800
+    "stars": 16185,
+    "last_commit": "2026-11-28T21:41:08Z",
+    "open_issues": 3803
   },
   "https://github.com/osmandapp/OsmAnd": {
     "stars": 6167,
-    "last_commit": "2026-11-27T23:49:19Z",
-    "open_issues": 3524
+    "last_commit": "2026-11-29T00:49:31Z",
+    "open_issues": 3537
   },
   "https://github.com/Ulauncher/Ulauncher": {
-    "stars": 4538,
+    "stars": 4539,
     "last_commit": "2026-11-05T20:49:49Z",
     "open_issues": 88
   },
   "https://github.com/Flow-Launcher/Flow.Launcher": {
-    "stars": 16111,
-    "last_commit": "2026-11-26T17:04:05Z",
-    "open_issues": 332
+    "stars": 16121,
+    "last_commit": "2026-11-28T21:25:34Z",
+    "open_issues": 345
   },
   "https://github.com/albertlauncher/albert": {
-    "stars": 8015,
+    "stars": 8016,
     "last_commit": "2026-11-03T22:35:46Z",
     "open_issues": 7
   },
   "https://github.com/formbricks/formbricks": {
-    "stars": 13310,
-    "last_commit": "2026-11-28T01:00:20Z",
+    "stars": 13317,
+    "last_commit": "2026-11-28T07:07:15Z",
     "open_issues": 141
   },
   "https://github.com/baptisteArno/typebot.io": {
-    "stars": 10655,
+    "stars": 10656,
     "last_commit": "2026-11-07T10:19:56Z",
     "open_issues": 21
   },
   "https://github.com/LimeSurvey/LimeSurvey": {
-    "stars": 3807,
+    "stars": 3808,
     "last_commit": "2026-11-27T18:17:19Z",
     "open_issues": 76
   },
   "https://github.com/WordPress/WordPress": {
-    "stars": 21568,
-    "last_commit": "2026-11-27T23:25:08Z",
+    "stars": 21572,
+    "last_commit": "2026-11-28T23:42:07Z",
     "open_issues": 3
   },
   "https://github.com/TryGhost/Ghost": {
-    "stars": 55949,
-    "last_commit": "2026-11-28T02:25:07Z",
-    "open_issues": 279
+    "stars": 55951,
+    "last_commit": "2026-11-29T00:44:00Z",
+    "open_issues": 280
   },
   "https://github.com/gohugoio/hugo": {
-    "stars": 90578,
+    "stars": 90586,
     "last_commit": "2026-11-27T19:21:36Z",
-    "open_issues": 218
+    "open_issues": 219
   },
   "https://github.com/GetPublii/Publii": {
-    "stars": 7410,
+    "stars": 7408,
     "last_commit": "2026-11-27T21:17:17Z",
-    "open_issues": 306
+    "open_issues": 307
   },
   "https://github.com/xournalpp/xournalpp": {
-    "stars": 15741,
-    "last_commit": "2026-11-26T01:27:17Z",
+    "stars": 15745,
+    "last_commit": "2026-11-29T04:23:10Z",
     "open_issues": 1279
   },
   "https://github.com/flxzt/rnote": {
-    "stars": 11919,
-    "last_commit": "2026-11-26T18:20:59Z",
-    "open_issues": 436
+    "stars": 11922,
+    "last_commit": "2026-11-28T10:23:40Z",
+    "open_issues": 437
   },
   "https://github.com/saber-notes/saber": {
-    "stars": 5091,
-    "last_commit": "2026-11-26T10:15:54Z",
+    "stars": 5092,
+    "last_commit": "2026-11-28T06:54:59Z",
     "open_issues": 423
   },
   "https://github.com/advplyr/audiobookshelf": {
-    "stars": 15142,
-    "last_commit": "2026-11-19T23:39:43Z",
-    "open_issues": 1305
+    "stars": 15158,
+    "last_commit": "2026-11-28T21:23:39Z",
+    "open_issues": 1308
   },
   "https://github.com/speedcrunch/SpeedCrunch": {
-    "stars": 292,
+    "stars": 293,
     "last_commit": "2026-10-04T16:54:58Z",
     "open_issues": 0
   },
   "https://github.com/dubinc/dub": {
-    "stars": 25241,
+    "stars": 25242,
     "last_commit": "2026-10-27T02:24:37Z",
     "open_issues": 76
   },
   "https://github.com/thedevs-network/kutt": {
-    "stars": 11225,
+    "stars": 11224,
     "last_commit": "2026-10-19T07:55:33Z",
     "open_issues": 98
   },
   "https://github.com/EddieHubCommunity/BioDrop": {
-    "stars": 5673,
+    "stars": 5672,
     "last_commit": "2024-07-01T07:13:31Z",
     "open_issues": 71
   },
   "https://github.com/passbolt/passbolt_api": {
-    "stars": 6253,
+    "stars": 6254,
     "last_commit": "2026-11-12T11:21:48Z",
     "open_issues": 27
   },
   "https://github.com/dani-garcia/vaultwarden": {
-    "stars": 71738,
+    "stars": 71785,
     "last_commit": "2026-11-25T16:02:05Z",
     "open_issues": 71
   },
