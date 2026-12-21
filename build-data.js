@@ -10,6 +10,14 @@ const VERSION = '17';
 async function main() {
   const { cardHtml, dealHtml, displayAdHtml, developerAdHtml, esc, CATEGORIES, categoryById } = await import('./card.mjs');
   const { apps, alts, stacks, resources, learning, games, aiHub, guides, radar } = loadAll();
+  const studios = require('./studio.json').map(([name, repo, license, summary, feature, warning, platforms]) => ({
+    name, id: name.toLowerCase().replace(/ /g, '-'), license, summary, platforms,
+    website: 'https://github.com/' + repo, repo: {host:'github',url:'https://github.com/' + repo},
+    domain:'github.com', type:'open-source', is_open_source:true, category:'audio', categories:['audio'],
+    replaces:['fl-studio'], pros:[feature], cons:[warning], switching_difficulty:'moderate',
+    cost_tier:'zero-cost', cost_label:'$0 to use', last_verified:'2026-12'
+  }));
+  alts.unshift(...studios.filter(s => !alts.some(a => a.id === s.id)));
   const appsById = Object.fromEntries(apps.map((a) => [a.id, a]));
   let deals = [];
   try { deals = JSON.parse(fs.readFileSync(path.join(root, 'data/affiliates.json'), 'utf8')); } catch (e) { /* none */ }
@@ -261,7 +269,7 @@ async function main() {
   <meta property="og:description" content="${esc(description)}">
   <meta property="og:type" content="website">
   <meta property="og:url" content="${canonical}">
-  <meta property="og:image" content="${image || 'https://appsolutelyfree.com/assets/screenshots/photopea.webp'}">
+  <meta property="og:image" content="${image || 'https://appsolutelyfree.com/assets/screens/photopea.jpg'}">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="${esc(title)}">
@@ -270,7 +278,7 @@ async function main() {
   <meta name="twitter:creator" content="@yishay">
   <meta name="twitter:title" content="${esc(title)}">
   <meta name="twitter:description" content="${esc(description)}">
-  <meta name="twitter:image" content="${image || 'https://appsolutelyfree.com/assets/screenshots/photopea.webp'}">
+  <meta name="twitter:image" content="${image || 'https://appsolutelyfree.com/assets/screens/photopea.jpg'}">
   <link rel="stylesheet" href="/style.css?v=${VERSION}">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -278,12 +286,17 @@ async function main() {
   <link rel="alternate" type="text/markdown" href="${SITE}/llms.txt" title="LLM-friendly content index">
   ${adNetworks.ethicalads && adNetworks.ethicalads.enabled ? '<script async src="https://media.ethicalads.io/media/client/ethicalads.min.js"></script>' : ''}
   <script type="application/ld+json">${JSON.stringify(jsonLd)}</script>
+<meta name="google-adsense-account" content="ca-pub-2161345131320461">
+  <script defer src="/publisher.js"></script>
+  <link rel="stylesheet" href="/discover.css">
 </head>`;
 
   const nav = `
   <nav class="topbar" aria-label="Main">
     <a class="brand" href="/">App<span>solutely</span> Free</a>
     <div class="topbar-links">
+      <a href="/open-source.html">Open source</a>
+      <a href="/devices.html">Device builds</a>
       <a href="/#categories">Categories</a>
       <a href="/resources/">Resources</a>
       <a href="/learning/">Learning</a>
@@ -350,7 +363,7 @@ async function main() {
     const description = `Looking to replace ${app.name}? Compare free, open-source alternatives like ${names}. Features, pros, cons, platforms, and download links.`;
     const canonical = `${SITE}/alternatives/${app.id}/`;
     const cat = categoryById(app.category);
-    const topShot = list[0]?.screenshot ? `${SITE}/${list[0].screenshot}` : 'https://appsolutelyfree.com/assets/screenshots/photopea.webp';
+    const topShot = list[0]?.screenshot ? `${SITE}/${list[0].screenshot}` : 'https://appsolutelyfree.com/assets/screens/photopea.jpg';
 
     const topAlt = list[0];
     const secondAlt = list[1];
@@ -512,7 +525,7 @@ async function main() {
     const title = `Best Free & Open Source ${cat.label} Software (${year})`;
     const description = `${cat.blurb} Browse ${list.length} free, open-source ${cat.label.toLowerCase()} apps with screenshots, pros, and cons.`;
     const canonical = `${SITE}/category/${cat.id}/`;
-    const catShot = list[0]?.screenshot ? `${SITE}/${list[0].screenshot}` : 'https://appsolutelyfree.com/assets/screenshots/photopea.webp';
+    const catShot = list[0]?.screenshot ? `${SITE}/${list[0].screenshot}` : 'https://appsolutelyfree.com/assets/screens/photopea.jpg';
 
     const catFaqItems = [
       {
@@ -1169,7 +1182,7 @@ async function main() {
   // 6. Privacy Policy Page
   write('privacy', `${head({
     title: `Privacy Policy | Appsolutely Free`,
-    description: `Privacy policy for Appsolutely Free. No user tracking cookies, client-side stack persistence, and transparent disclosures.`,
+    description: `Privacy policy for Appsolutely Free. Advertising choices, client-side stack persistence, and transparent disclosures.`,
     canonical: `${SITE}/privacy/`,
     jsonLd: {
       '@context': 'https://schema.org',
@@ -1202,7 +1215,7 @@ async function main() {
 
     <article class="glass-panel" style="padding: 2.25rem; border-radius: var(--radius); line-height: 1.7; display: flex; flex-direction: column; gap: 1.5rem;">
       <section>
-        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.35rem; margin-bottom: 0.6rem; color: #fff;">1. We Don't Track You</h2>
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.35rem; margin-bottom: 0.6rem; color: #fff;">1. Browsing and advertising choices</h2>
         <p>Appsolutely Free does not run invasive cross-site tracking scripts or sell visitor profiles to data brokers. You can browse all 260+ alternatives, courses, games, and guides with zero account creation.</p>
       </section>
 
@@ -1213,7 +1226,7 @@ async function main() {
 
       <section>
         <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.35rem; margin-bottom: 0.6rem; color: #fff;">3. Advertising &amp; Affiliate Disclosure</h2>
-        <p>To fund server hosting, domain fees, and continuous editorial testing, this site displays Google AdSense units and may participate in affiliate programs. When you click an external link to an optional paid provider, they may place a referral cookie subject to their privacy policy.</p>
+        <p>To fund server hosting, domain fees, and continuous editorial testing, this site offers optional Google AdSense ads (Google may use cookies and device identifiers for ad delivery and measurement, see <a href="https://policies.google.com/technologies/partner-sites">Google’s explanation</a>). You can change your choice using Ad settings in the footer. Appsolutely Free stores your choice in local storage and may participate in affiliate programs. When you click an external link to an optional paid provider, they may place a referral cookie subject to their privacy policy.</p>
       </section>
 
       <section>
@@ -1369,6 +1382,7 @@ ${apps.slice(0, 30).map((a) => {
 
   urls.push({ loc: `${SITE}/llms.txt`, priority: '0.8', changefreq: 'weekly' });
   urls.push({ loc: `${SITE}/llms-full.txt`, priority: '0.8', changefreq: 'weekly' });
+  for(const page of ['devices.html','open-source.html']) urls.push({loc:SITE+'/'+page,priority:'0.9',changefreq:'weekly'});
   urls.push({ loc: `${SITE}/data.json`, priority: '0.8', changefreq: 'weekly' });
 
   fs.writeFileSync(path.join(root, 'sitemap.xml'),

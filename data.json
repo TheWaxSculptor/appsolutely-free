@@ -792,6 +792,112 @@
   ],
   "alternatives": [
     {
+      "name": "Gridline",
+      "id": "gridline",
+      "license": "GPL-3.0",
+      "summary": "Open a copy of an FL Studio project and edit patterns, notes and mixer channels. Save back to .flp for another session.",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "website": "https://github.com/lolitemaultes/Gridline",
+      "repo": {
+        "host": "github",
+        "url": "https://github.com/lolitemaultes/Gridline"
+      },
+      "domain": "github.com",
+      "type": "open-source",
+      "is_open_source": true,
+      "category": "audio",
+      "categories": [
+        "audio"
+      ],
+      "replaces": [
+        "fl-studio"
+      ],
+      "pros": [
+        "Reads and writes .flp projects"
+      ],
+      "cons": [
+        "Compare the mix against a reference bounce. Instrument translations can sound different."
+      ],
+      "switching_difficulty": "moderate",
+      "cost_tier": "zero-cost",
+      "cost_label": "$0 to use",
+      "last_verified": "2026-12"
+    },
+    {
+      "name": "LYNX SHARE",
+      "id": "lynx-share",
+      "license": "AGPL-3.0",
+      "summary": "Bring FL Studio and Ableton Live projects into one workstation. Switch layouts as you move from arranging to mixing.",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "website": "https://github.com/Ka1-S/LYNX-SHARE",
+      "repo": {
+        "host": "github",
+        "url": "https://github.com/Ka1-S/LYNX-SHARE"
+      },
+      "domain": "github.com",
+      "type": "open-source",
+      "is_open_source": true,
+      "category": "audio",
+      "categories": [
+        "audio"
+      ],
+      "replaces": [
+        "fl-studio"
+      ],
+      "pros": [
+        "Imports .flp and .als files"
+      ],
+      "cons": [
+        "This is beta software. Keep the original session and export stems first."
+      ],
+      "switching_difficulty": "moderate",
+      "cost_tier": "zero-cost",
+      "cost_label": "$0 to use",
+      "last_verified": "2026-12"
+    },
+    {
+      "name": "Synkopa",
+      "id": "synkopa",
+      "license": "AGPL-3.0",
+      "summary": "Start a beat in a channel rack, edit notes in a piano roll and arrange the patterns into a song.",
+      "platforms": [
+        "linux"
+      ],
+      "website": "https://github.com/miskibin/synkopa",
+      "repo": {
+        "host": "github",
+        "url": "https://github.com/miskibin/synkopa"
+      },
+      "domain": "github.com",
+      "type": "open-source",
+      "is_open_source": true,
+      "category": "audio",
+      "categories": [
+        "audio"
+      ],
+      "replaces": [
+        "fl-studio"
+      ],
+      "pros": [
+        "Pattern sequencing and vocal tuning"
+      ],
+      "cons": [
+        "Choose this for the workflow. Check project compatibility before moving a library."
+      ],
+      "switching_difficulty": "moderate",
+      "cost_tier": "zero-cost",
+      "cost_label": "$0 to use",
+      "last_verified": "2026-12"
+    },
+    {
       "name": "Apache OpenOffice",
       "summary": "Long-running free office suite with a word processor, spreadsheet, presentations, drawing, and database tools.",
       "type": "open-source",
@@ -837,9 +943,9 @@
       "id": "apache-openoffice",
       "domain": "openoffice.org",
       "health": {
-        "stars": 1250,
-        "last_commit": "2026-10-08T08:28:04Z",
-        "open_issues": 19
+        "stars": 1285,
+        "last_commit": "2026-12-20T23:55:21Z",
+        "open_issues": 18
       },
       "category": "office",
       "categories": [
@@ -895,9 +1001,9 @@
       "id": "filmcraft",
       "domain": "getartcraft.com",
       "health": {
-        "stars": 8808,
-        "last_commit": "2026-10-11T01:46:53Z",
-        "open_issues": 332
+        "stars": 20164,
+        "last_commit": "2026-12-20T04:54:27Z",
+        "open_issues": 2771
       },
       "category": "video",
       "categories": [
@@ -932,9 +1038,9 @@
       "id": "onlyoffice",
       "domain": "onlyoffice.com",
       "health": {
-        "stars": 6987,
-        "last_commit": "2026-07-22T09:43:52Z",
-        "open_issues": 1156
+        "stars": 7226,
+        "last_commit": "2026-11-13T11:49:08Z",
+        "open_issues": 1195
       },
       "category": "office",
       "categories": [
@@ -990,9 +1096,9 @@
       "id": "penpot",
       "domain": "penpot.app",
       "health": {
-        "stars": 60890,
-        "last_commit": "2026-10-10T22:05:05Z",
-        "open_issues": 808
+        "stars": 63653,
+        "last_commit": "2026-12-19T07:59:34Z",
+        "open_issues": 920
       },
       "category": "design",
       "categories": [
@@ -1052,9 +1158,9 @@
       "id": "photocraft",
       "domain": "getartcraft.com",
       "health": {
-        "stars": 42778,
-        "last_commit": "2026-10-11T03:40:27Z",
-        "open_issues": 987
+        "stars": 85315,
+        "last_commit": "2026-12-21T03:41:18Z",
+        "open_issues": 6226
       },
       "category": "design",
       "categories": [
@@ -1206,9 +1312,9 @@
       "switching_difficulty": "moderate",
       "domain": "darktable.org",
       "health": {
-        "stars": 13254,
-        "last_commit": "2026-10-09T15:44:34Z",
-        "open_issues": 654
+        "stars": 13679,
+        "last_commit": "2026-12-21T00:44:59Z",
+        "open_issues": 632
       },
       "category": "photo",
       "categories": [
@@ -1251,9 +1357,9 @@
       "switching_difficulty": "moderate",
       "domain": "rawtherapee.com",
       "health": {
-        "stars": 4220,
-        "last_commit": "2026-10-07T07:20:08Z",
-        "open_issues": 1046
+        "stars": 4346,
+        "last_commit": "2026-11-29T19:36:59Z",
+        "open_issues": 1073
       },
       "category": "photo",
       "categories": [
@@ -1297,8 +1403,8 @@
       "switching_difficulty": "hard",
       "domain": "blender.org",
       "health": {
-        "stars": 20806,
-        "last_commit": "2026-10-10T23:01:49Z",
+        "stars": 24061,
+        "last_commit": "2026-12-20T20:56:50Z",
         "open_issues": 0
       },
       "category": "3d-cad",
@@ -1344,8 +1450,8 @@
       "switching_difficulty": "moderate",
       "domain": "kdenlive.org",
       "health": {
-        "stars": 5826,
-        "last_commit": "2026-10-11T03:39:59Z",
+        "stars": 6357,
+        "last_commit": "2026-12-21T03:10:02Z",
         "open_issues": 0
       },
       "category": "video",
@@ -1390,9 +1496,9 @@
       "switching_difficulty": "easy",
       "domain": "shotcut.org",
       "health": {
-        "stars": 15390,
-        "last_commit": "2026-10-06T19:36:06Z",
-        "open_issues": 52
+        "stars": 16007,
+        "last_commit": "2026-12-20T19:11:12Z",
+        "open_issues": 45
       },
       "category": "video",
       "categories": [
@@ -1436,9 +1542,9 @@
       "switching_difficulty": "easy",
       "domain": "openshot.org",
       "health": {
-        "stars": 6617,
-        "last_commit": "2026-10-10T23:53:43Z",
-        "open_issues": 436
+        "stars": 6959,
+        "last_commit": "2026-12-12T18:51:17Z",
+        "open_issues": 334
       },
       "category": "video",
       "categories": [
@@ -1481,9 +1587,9 @@
       "switching_difficulty": "moderate",
       "domain": "obsproject.com",
       "health": {
-        "stars": 77266,
-        "last_commit": "2026-10-10T01:13:10Z",
-        "open_issues": 1145
+        "stars": 81350,
+        "last_commit": "2026-12-19T00:38:49Z",
+        "open_issues": 1217
       },
       "category": "video",
       "categories": [
@@ -1526,9 +1632,9 @@
       "switching_difficulty": "hard",
       "domain": "natrongithub.github.io",
       "health": {
-        "stars": 5576,
-        "last_commit": "2026-07-24T09:49:49Z",
-        "open_issues": 289
+        "stars": 5856,
+        "last_commit": "2026-12-21T03:49:24Z",
+        "open_issues": 355
       },
       "category": "video",
       "categories": [
@@ -1571,9 +1677,9 @@
       "switching_difficulty": "easy",
       "domain": "audacityteam.org",
       "health": {
-        "stars": 18695,
-        "last_commit": "2026-10-09T11:48:56Z",
-        "open_issues": 1853
+        "stars": 19401,
+        "last_commit": "2026-12-20T12:14:06Z",
+        "open_issues": 2017
       },
       "category": "audio",
       "categories": [
@@ -1617,9 +1723,9 @@
       "switching_difficulty": "hard",
       "domain": "ardour.org",
       "health": {
-        "stars": 5337,
-        "last_commit": "2026-10-10T13:42:15Z",
-        "open_issues": 51
+        "stars": 5540,
+        "last_commit": "2026-12-21T00:04:55Z",
+        "open_issues": 52
       },
       "category": "audio",
       "categories": [
@@ -1662,9 +1768,9 @@
       "switching_difficulty": "moderate",
       "domain": "lmms.io",
       "health": {
-        "stars": 10461,
-        "last_commit": "2026-09-27T21:00:26Z",
-        "open_issues": 1471
+        "stars": 10864,
+        "last_commit": "2026-12-20T06:20:41Z",
+        "open_issues": 1508
       },
       "category": "audio",
       "categories": [
@@ -1707,9 +1813,9 @@
       "switching_difficulty": "easy",
       "domain": "musescore.org",
       "health": {
-        "stars": 15221,
-        "last_commit": "2026-10-09T17:30:31Z",
-        "open_issues": 4309
+        "stars": 15639,
+        "last_commit": "2026-12-20T12:14:23Z",
+        "open_issues": 4572
       },
       "category": "audio",
       "categories": [
@@ -1753,9 +1859,9 @@
       "switching_difficulty": "hard",
       "domain": "freecad.org",
       "health": {
-        "stars": 34134,
-        "last_commit": "2026-10-11T03:49:57Z",
-        "open_issues": 3984
+        "stars": 36750,
+        "last_commit": "2026-12-21T00:19:50Z",
+        "open_issues": 4188
       },
       "category": "3d-cad",
       "categories": [
@@ -1798,9 +1904,9 @@
       "switching_difficulty": "moderate",
       "domain": "librecad.org",
       "health": {
-        "stars": 6463,
-        "last_commit": "2026-10-11T02:38:15Z",
-        "open_issues": 559
+        "stars": 6731,
+        "last_commit": "2026-12-21T03:46:05Z",
+        "open_issues": 504
       },
       "category": "3d-cad",
       "categories": [
@@ -1843,9 +1949,9 @@
       "switching_difficulty": "hard",
       "domain": "openscad.org",
       "health": {
-        "stars": 10414,
-        "last_commit": "2026-10-08T08:15:01Z",
-        "open_issues": 827
+        "stars": 10947,
+        "last_commit": "2026-12-21T01:30:02Z",
+        "open_issues": 847
       },
       "category": "3d-cad",
       "categories": [
@@ -1924,9 +2030,9 @@
       "switching_difficulty": "easy",
       "domain": "vscodium.com",
       "health": {
-        "stars": 33588,
-        "last_commit": "2026-10-08T23:11:51Z",
-        "open_issues": 138
+        "stars": 34577,
+        "last_commit": "2026-12-17T00:28:41Z",
+        "open_issues": 150
       },
       "category": "dev",
       "categories": [
@@ -1970,9 +2076,9 @@
       "switching_difficulty": "hard",
       "domain": "neovim.io",
       "health": {
-        "stars": 102978,
-        "last_commit": "2026-10-11T03:30:37Z",
-        "open_issues": 1958
+        "stars": 104506,
+        "last_commit": "2026-12-21T03:16:55Z",
+        "open_issues": 2015
       },
       "category": "dev",
       "categories": [
@@ -2015,9 +2121,9 @@
       "switching_difficulty": "easy",
       "domain": "usebruno.com",
       "health": {
-        "stars": 47444,
-        "last_commit": "2026-10-10T05:00:16Z",
-        "open_issues": 1872
+        "stars": 48940,
+        "last_commit": "2026-12-19T07:37:18Z",
+        "open_issues": 2163
       },
       "category": "dev",
       "categories": [
@@ -2062,9 +2168,9 @@
       "switching_difficulty": "easy",
       "domain": "hoppscotch.io",
       "health": {
-        "stars": 80591,
-        "last_commit": "2026-10-07T05:46:25Z",
-        "open_issues": 847
+        "stars": 81186,
+        "last_commit": "2026-12-14T13:53:22Z",
+        "open_issues": 988
       },
       "category": "dev",
       "categories": [
@@ -2111,9 +2217,9 @@
       "switching_difficulty": "moderate",
       "domain": "coolify.io",
       "health": {
-        "stars": 62838,
-        "last_commit": "2026-10-09T18:42:05Z",
-        "open_issues": 732
+        "stars": 68510,
+        "last_commit": "2026-12-20T22:40:20Z",
+        "open_issues": 28
       },
       "category": "dev",
       "categories": [
@@ -2160,9 +2266,9 @@
       "switching_difficulty": "moderate",
       "domain": "supabase.com",
       "health": {
-        "stars": 111323,
-        "last_commit": "2026-10-11T00:43:52Z",
-        "open_issues": 1149
+        "stars": 116246,
+        "last_commit": "2026-12-21T03:39:10Z",
+        "open_issues": 1530
       },
       "category": "dev",
       "categories": [
@@ -2209,9 +2315,9 @@
       "switching_difficulty": "moderate",
       "domain": "appwrite.io",
       "health": {
-        "stars": 57628,
-        "last_commit": "2026-10-10T21:21:34Z",
-        "open_issues": 779
+        "stars": 59110,
+        "last_commit": "2026-12-21T03:43:50Z",
+        "open_issues": 489
       },
       "category": "dev",
       "categories": [
@@ -2258,9 +2364,9 @@
       "switching_difficulty": "hard",
       "domain": "keycloak.org",
       "health": {
-        "stars": 37280,
-        "last_commit": "2026-10-11T03:43:12Z",
-        "open_issues": 3244
+        "stars": 38473,
+        "last_commit": "2026-12-20T04:14:26Z",
+        "open_issues": 3812
       },
       "category": "dev",
       "categories": [
@@ -2310,9 +2416,9 @@
       "switching_difficulty": "easy",
       "domain": "libreoffice.org",
       "health": {
-        "stars": 4490,
-        "last_commit": "2026-10-11T03:04:36Z",
-        "open_issues": 1
+        "stars": 4823,
+        "last_commit": "2026-12-21T03:39:49Z",
+        "open_issues": 3
       },
       "category": "office",
       "categories": [
@@ -2356,9 +2462,9 @@
       "switching_difficulty": "easy",
       "domain": "drawio.com",
       "health": {
-        "stars": 8670,
-        "last_commit": "2026-10-08T21:48:25Z",
-        "open_issues": 36
+        "stars": 9982,
+        "last_commit": "2026-12-20T19:15:01Z",
+        "open_issues": 27
       },
       "category": "office",
       "categories": [
@@ -2403,9 +2509,9 @@
       "switching_difficulty": "easy",
       "domain": "stirlingpdf.com",
       "health": {
-        "stars": 93960,
-        "last_commit": "2026-10-10T23:01:29Z",
-        "open_issues": 545
+        "stars": 99342,
+        "last_commit": "2026-12-21T03:16:28Z",
+        "open_issues": 511
       },
       "category": "office",
       "categories": [
@@ -2453,9 +2559,9 @@
       "switching_difficulty": "easy",
       "domain": "pdfsam.org",
       "health": {
-        "stars": 4617,
-        "last_commit": "2026-10-02T11:03:21Z",
-        "open_issues": 123
+        "stars": 4719,
+        "last_commit": "2026-12-17T11:56:43Z",
+        "open_issues": 122
       },
       "category": "office",
       "categories": [
@@ -2538,9 +2644,9 @@
       "switching_difficulty": "easy",
       "domain": "joplinapp.org",
       "health": {
-        "stars": 56671,
-        "last_commit": "2026-10-10T23:37:12Z",
-        "open_issues": 653
+        "stars": 57733,
+        "last_commit": "2026-12-20T23:45:25Z",
+        "open_issues": 682
       },
       "category": "productivity",
       "categories": [
@@ -2586,9 +2692,9 @@
       "switching_difficulty": "easy",
       "domain": "standardnotes.com",
       "health": {
-        "stars": 6649,
-        "last_commit": "2026-10-09T22:38:40Z",
-        "open_issues": 98
+        "stars": 6773,
+        "last_commit": "2026-12-05T04:16:42Z",
+        "open_issues": 102
       },
       "category": "productivity",
       "categories": [
@@ -2634,9 +2740,9 @@
       "switching_difficulty": "easy",
       "domain": "appflowy.com",
       "health": {
-        "stars": 77228,
-        "last_commit": "2026-10-08T11:00:14Z",
-        "open_issues": 1038
+        "stars": 80721,
+        "last_commit": "2026-12-11T08:25:22Z",
+        "open_issues": 814
       },
       "category": "productivity",
       "categories": [
@@ -2687,9 +2793,9 @@
       "switching_difficulty": "moderate",
       "domain": "logseq.com",
       "health": {
-        "stars": 45205,
-        "last_commit": "2026-10-11T03:59:18Z",
-        "open_issues": 994
+        "stars": 45960,
+        "last_commit": "2026-12-21T03:50:00Z",
+        "open_issues": 896
       },
       "category": "productivity",
       "categories": [
@@ -2734,9 +2840,9 @@
       "switching_difficulty": "easy",
       "domain": "languagetool.org",
       "health": {
-        "stars": 15119,
-        "last_commit": "2026-10-10T11:52:46Z",
-        "open_issues": 2152
+        "stars": 15387,
+        "last_commit": "2026-12-20T20:09:45Z",
+        "open_issues": 2189
       },
       "category": "productivity",
       "categories": [
@@ -2783,9 +2889,9 @@
       "switching_difficulty": "moderate",
       "domain": "cal.com",
       "health": {
-        "stars": 48943,
-        "last_commit": "2026-09-26T07:48:40Z",
-        "open_issues": 1501
+        "stars": 50982,
+        "last_commit": "2026-11-13T19:35:07Z",
+        "open_issues": 1758
       },
       "category": "productivity",
       "categories": [
@@ -2832,9 +2938,9 @@
       "switching_difficulty": "moderate",
       "domain": "plane.so",
       "health": {
-        "stars": 60656,
-        "last_commit": "2026-10-09T12:23:53Z",
-        "open_issues": 1105
+        "stars": 64466,
+        "last_commit": "2026-12-19T14:02:45Z",
+        "open_issues": 1340
       },
       "category": "productivity",
       "categories": [
@@ -2882,9 +2988,9 @@
       "switching_difficulty": "easy",
       "domain": "vikunja.io",
       "health": {
-        "stars": 5686,
-        "last_commit": "2026-10-11T02:07:52Z",
-        "open_issues": 261
+        "stars": 6413,
+        "last_commit": "2026-12-21T02:10:43Z",
+        "open_issues": 260
       },
       "category": "productivity",
       "categories": [
@@ -2934,9 +3040,9 @@
       "switching_difficulty": "easy",
       "domain": "actualbudget.org",
       "health": {
-        "stars": 29425,
-        "last_commit": "2026-10-11T03:47:54Z",
-        "open_issues": 228
+        "stars": 30964,
+        "last_commit": "2026-12-20T22:52:37Z",
+        "open_issues": 195
       },
       "category": "productivity",
       "categories": [
@@ -2983,9 +3089,9 @@
       "switching_difficulty": "hard",
       "domain": "firefly-iii.org",
       "health": {
-        "stars": 24865,
-        "last_commit": "2026-10-10T13:02:00Z",
-        "open_issues": 155
+        "stars": 25536,
+        "last_commit": "2026-12-21T03:44:00Z",
+        "open_issues": 152
       },
       "category": "productivity",
       "categories": [
@@ -3036,9 +3142,9 @@
       "switching_difficulty": "moderate",
       "domain": "element.io",
       "health": {
-        "stars": 13553,
-        "last_commit": "2026-10-11T01:10:48Z",
-        "open_issues": 3715
+        "stars": 13715,
+        "last_commit": "2026-12-21T03:29:47Z",
+        "open_issues": 3663
       },
       "category": "communication",
       "categories": [
@@ -3085,9 +3191,9 @@
       "switching_difficulty": "moderate",
       "domain": "rocket.chat",
       "health": {
-        "stars": 46244,
-        "last_commit": "2026-10-11T00:00:05Z",
-        "open_issues": 4209
+        "stars": 46691,
+        "last_commit": "2026-12-20T23:27:03Z",
+        "open_issues": 4704
       },
       "category": "communication",
       "categories": [
@@ -3139,9 +3245,9 @@
       "switching_difficulty": "moderate",
       "domain": "zulip.com",
       "health": {
-        "stars": 26025,
-        "last_commit": "2026-10-09T17:57:57Z",
-        "open_issues": 2050
+        "stars": 26476,
+        "last_commit": "2026-12-20T17:53:53Z",
+        "open_issues": 2121
       },
       "category": "communication",
       "categories": [
@@ -3190,9 +3296,9 @@
       "switching_difficulty": "easy",
       "domain": "jitsi.org",
       "health": {
-        "stars": 30067,
-        "last_commit": "2026-10-09T20:47:26Z",
-        "open_issues": 141
+        "stars": 30456,
+        "last_commit": "2026-12-20T16:48:54Z",
+        "open_issues": 242
       },
       "category": "communication",
       "categories": [
@@ -3244,9 +3350,9 @@
       "switching_difficulty": "easy",
       "domain": "bitwarden.com",
       "health": {
-        "stars": 13960,
-        "last_commit": "2026-10-10T14:32:36Z",
-        "open_issues": 1346
+        "stars": 14484,
+        "last_commit": "2026-12-21T01:19:57Z",
+        "open_issues": 1727
       },
       "category": "security",
       "categories": [
@@ -3290,9 +3396,9 @@
       "switching_difficulty": "moderate",
       "domain": "keepassxc.org",
       "health": {
-        "stars": 29156,
-        "last_commit": "2026-10-10T12:23:33Z",
-        "open_issues": 931
+        "stars": 30754,
+        "last_commit": "2026-12-21T03:38:07Z",
+        "open_issues": 1076
       },
       "category": "security",
       "categories": [
@@ -3333,9 +3439,9 @@
       "switching_difficulty": "easy",
       "domain": "getaegis.app",
       "health": {
-        "stars": 13253,
-        "last_commit": "2026-09-06T10:30:01Z",
-        "open_issues": 128
+        "stars": 13882,
+        "last_commit": "2026-11-27T12:25:54Z",
+        "open_issues": 132
       },
       "category": "security",
       "categories": [
@@ -3381,9 +3487,9 @@
       "switching_difficulty": "easy",
       "domain": "ente.io",
       "health": {
-        "stars": 29348,
-        "last_commit": "2026-10-09T14:17:07Z",
-        "open_issues": 218
+        "stars": 31208,
+        "last_commit": "2026-12-21T01:50:22Z",
+        "open_issues": 205
       },
       "category": "security",
       "categories": [
@@ -3428,9 +3534,9 @@
       "switching_difficulty": "easy",
       "domain": "mullvad.net",
       "health": {
-        "stars": 7648,
-        "last_commit": "2026-10-11T03:34:28Z",
-        "open_issues": 162
+        "stars": 7909,
+        "last_commit": "2026-12-21T03:52:28Z",
+        "open_issues": 176
       },
       "category": "security",
       "categories": [
@@ -3516,9 +3622,9 @@
       "switching_difficulty": "hard",
       "domain": "nextcloud.com",
       "health": {
-        "stars": 37057,
-        "last_commit": "2026-10-11T02:54:40Z",
-        "open_issues": 3787
+        "stars": 37923,
+        "last_commit": "2026-12-21T00:16:48Z",
+        "open_issues": 2831
       },
       "category": "cloud",
       "categories": [
@@ -3567,9 +3673,9 @@
       "switching_difficulty": "moderate",
       "domain": "syncthing.net",
       "health": {
-        "stars": 89290,
-        "last_commit": "2026-10-10T01:26:23Z",
-        "open_issues": 388
+        "stars": 91922,
+        "last_commit": "2026-12-21T03:48:34Z",
+        "open_issues": 417
       },
       "category": "cloud",
       "categories": [
@@ -3613,9 +3719,9 @@
       "switching_difficulty": "hard",
       "domain": "immich.app",
       "health": {
-        "stars": 115983,
-        "last_commit": "2026-10-11T00:26:00Z",
-        "open_issues": 707
+        "stars": 123083,
+        "last_commit": "2026-12-21T02:53:20Z",
+        "open_issues": 656
       },
       "category": "cloud",
       "categories": [
@@ -3667,9 +3773,9 @@
       "switching_difficulty": "moderate",
       "domain": "jellyfin.org",
       "health": {
-        "stars": 57987,
-        "last_commit": "2026-10-10T02:10:31Z",
-        "open_issues": 727
+        "stars": 60740,
+        "last_commit": "2026-12-20T20:21:39Z",
+        "open_issues": 1062
       },
       "category": "media",
       "categories": [
@@ -3717,9 +3823,9 @@
       "switching_difficulty": "easy",
       "domain": "7-zip.org",
       "health": {
-        "stars": 4136,
-        "last_commit": "2026-10-06T07:46:46Z",
-        "open_issues": 197
+        "stars": 4855,
+        "last_commit": "2026-11-07T11:22:53Z",
+        "open_issues": 249
       },
       "category": "utilities",
       "categories": [
@@ -3762,8 +3868,8 @@
       "switching_difficulty": "easy",
       "domain": "peazip.github.io",
       "health": {
-        "stars": 7951,
-        "last_commit": "2026-10-07T14:06:49Z",
+        "stars": 8309,
+        "last_commit": "2026-12-20T04:42:22Z",
         "open_issues": 17
       },
       "category": "utilities",
@@ -3807,9 +3913,9 @@
       "switching_difficulty": "moderate",
       "domain": "virtualbox.org",
       "health": {
-        "stars": 1435,
-        "last_commit": "2026-10-08T15:15:47Z",
-        "open_issues": 473
+        "stars": 1722,
+        "last_commit": "2026-12-15T14:11:53Z",
+        "open_issues": 606
       },
       "category": "utilities",
       "categories": [
@@ -3855,9 +3961,9 @@
       "switching_difficulty": "easy",
       "domain": "rustdesk.com",
       "health": {
-        "stars": 125450,
-        "last_commit": "2026-10-10T14:29:11Z",
-        "open_issues": 176
+        "stars": 136621,
+        "last_commit": "2026-12-21T03:45:12Z",
+        "open_issues": 276
       },
       "category": "utilities",
       "categories": [
@@ -3903,9 +4009,9 @@
       "switching_difficulty": "moderate",
       "domain": "getsharex.com",
       "health": {
-        "stars": 39995,
-        "last_commit": "2026-10-10T23:09:32Z",
-        "open_issues": 630
+        "stars": 42481,
+        "last_commit": "2026-12-12T06:26:52Z",
+        "open_issues": 550
       },
       "category": "utilities",
       "categories": [
@@ -3948,9 +4054,9 @@
       "switching_difficulty": "easy",
       "domain": "flameshot.org",
       "health": {
-        "stars": 31147,
-        "last_commit": "2026-10-10T13:16:34Z",
-        "open_issues": 741
+        "stars": 31951,
+        "last_commit": "2026-12-19T20:45:48Z",
+        "open_issues": 774
       },
       "category": "utilities",
       "categories": [
@@ -3992,9 +4098,9 @@
       "switching_difficulty": "easy",
       "domain": "bleachbit.org",
       "health": {
-        "stars": 7073,
-        "last_commit": "2026-10-10T16:49:39Z",
-        "open_issues": 331
+        "stars": 7846,
+        "last_commit": "2026-12-20T19:40:22Z",
+        "open_issues": 235
       },
       "category": "utilities",
       "categories": [
@@ -4037,9 +4143,9 @@
       "switching_difficulty": "moderate",
       "domain": "metabase.com",
       "health": {
-        "stars": 49607,
-        "last_commit": "2026-10-11T03:50:46Z",
-        "open_issues": 4556
+        "stars": 51034,
+        "last_commit": "2026-12-21T03:53:30Z",
+        "open_issues": 4724
       },
       "category": "business",
       "categories": [
@@ -4087,9 +4193,9 @@
       "switching_difficulty": "hard",
       "domain": "superset.apache.org",
       "health": {
-        "stars": 75099,
-        "last_commit": "2026-10-10T23:55:54Z",
-        "open_issues": 561
+        "stars": 76045,
+        "last_commit": "2026-12-21T03:26:50Z",
+        "open_issues": 506
       },
       "category": "business",
       "categories": [
@@ -4136,9 +4242,9 @@
       "switching_difficulty": "easy",
       "domain": "plausible.io",
       "health": {
-        "stars": 29360,
-        "last_commit": "2026-10-09T11:40:56Z",
-        "open_issues": 65
+        "stars": 30184,
+        "last_commit": "2026-12-18T13:52:13Z",
+        "open_issues": 51
       },
       "category": "business",
       "categories": [
@@ -4185,9 +4291,9 @@
       "switching_difficulty": "easy",
       "domain": "umami.is",
       "health": {
-        "stars": 39297,
-        "last_commit": "2026-10-10T19:03:27Z",
-        "open_issues": 122
+        "stars": 40918,
+        "last_commit": "2026-12-19T18:02:08Z",
+        "open_issues": 166
       },
       "category": "business",
       "categories": [
@@ -4234,9 +4340,9 @@
       "switching_difficulty": "moderate",
       "domain": "listmonk.app",
       "health": {
-        "stars": 23741,
-        "last_commit": "2026-10-11T02:26:43Z",
-        "open_issues": 105
+        "stars": 24781,
+        "last_commit": "2026-12-19T02:14:51Z",
+        "open_issues": 76
       },
       "category": "business",
       "categories": [
@@ -4283,9 +4389,9 @@
       "switching_difficulty": "moderate",
       "domain": "nocodb.com",
       "health": {
-        "stars": 65242,
-        "last_commit": "2026-10-11T03:16:20Z",
-        "open_issues": 718
+        "stars": 65773,
+        "last_commit": "2026-12-19T10:25:17Z",
+        "open_issues": 237
       },
       "category": "business",
       "categories": [
@@ -4332,9 +4438,9 @@
       "switching_difficulty": "moderate",
       "domain": "activepieces.com",
       "health": {
-        "stars": 24986,
-        "last_commit": "2026-10-10T22:42:49Z",
-        "open_issues": 700
+        "stars": 26221,
+        "last_commit": "2026-12-21T03:53:30Z",
+        "open_issues": 1014
       },
       "category": "business",
       "categories": [
@@ -4569,9 +4675,9 @@
       "switching_difficulty": "easy",
       "domain": "pinta-project.com",
       "health": {
-        "stars": 4082,
-        "last_commit": "2026-10-08T13:57:08Z",
-        "open_issues": 222
+        "stars": 4200,
+        "last_commit": "2026-12-17T03:24:27Z",
+        "open_issues": 231
       },
       "category": "design",
       "categories": [
@@ -5387,9 +5493,9 @@
       "switching_difficulty": "easy",
       "domain": "excalidraw.com",
       "health": {
-        "stars": 133623,
-        "last_commit": "2026-10-10T21:34:02Z",
-        "open_issues": 3260
+        "stars": 137738,
+        "last_commit": "2026-12-20T12:13:42Z",
+        "open_issues": 3914
       },
       "category": "office",
       "categories": [
@@ -5625,9 +5731,9 @@
       "switching_difficulty": "easy",
       "domain": "simplenote.com",
       "health": {
-        "stars": 5270,
-        "last_commit": "2026-10-05T16:12:28Z",
-        "open_issues": 280
+        "stars": 5307,
+        "last_commit": "2026-12-18T23:33:02Z",
+        "open_issues": 264
       },
       "category": "productivity",
       "categories": [
@@ -5744,9 +5850,9 @@
       "switching_difficulty": "moderate",
       "domain": "kanboard.org",
       "health": {
-        "stars": 9903,
-        "last_commit": "2026-10-11T02:08:24Z",
-        "open_issues": 168
+        "stars": 10025,
+        "last_commit": "2026-12-20T23:54:53Z",
+        "open_issues": 145
       },
       "category": "productivity",
       "categories": [
@@ -6141,9 +6247,9 @@
       "switching_difficulty": "easy",
       "domain": "ente.io",
       "health": {
-        "stars": 29348,
-        "last_commit": "2026-10-09T14:17:07Z",
-        "open_issues": 218
+        "stars": 31208,
+        "last_commit": "2026-12-21T01:50:22Z",
+        "open_issues": 205
       },
       "category": "cloud",
       "categories": [
@@ -6185,9 +6291,9 @@
       "switching_difficulty": "hard",
       "domain": "photoprism.app",
       "health": {
-        "stars": 40280,
-        "last_commit": "2026-10-10T18:07:27Z",
-        "open_issues": 457
+        "stars": 40563,
+        "last_commit": "2026-12-20T00:16:59Z",
+        "open_issues": 481
       },
       "category": "cloud",
       "categories": [
@@ -6237,9 +6343,9 @@
       "switching_difficulty": "moderate",
       "domain": "kodi.tv",
       "health": {
-        "stars": 21304,
-        "last_commit": "2026-10-10T23:12:34Z",
-        "open_issues": 518
+        "stars": 21653,
+        "last_commit": "2026-12-21T03:49:39Z",
+        "open_issues": 690
       },
       "category": "media",
       "categories": [
@@ -6471,9 +6577,9 @@
       "switching_difficulty": "easy",
       "domain": "code.visualstudio.com",
       "health": {
-        "stars": 193536,
-        "last_commit": "2026-10-11T04:00:12Z",
-        "open_issues": 21716
+        "stars": 194616,
+        "last_commit": "2026-12-21T03:26:25Z",
+        "open_issues": 20872
       },
       "category": "dev",
       "categories": [
@@ -6517,9 +6623,9 @@
       "switching_difficulty": "easy",
       "domain": "zed.dev",
       "health": {
-        "stars": 91561,
-        "last_commit": "2026-10-11T03:05:38Z",
-        "open_issues": 3012
+        "stars": 97326,
+        "last_commit": "2026-12-21T02:51:48Z",
+        "open_issues": 2840
       },
       "category": "dev",
       "categories": [
@@ -6596,9 +6702,9 @@
       "switching_difficulty": "easy",
       "domain": "insomnia.rest",
       "health": {
-        "stars": 40035,
-        "last_commit": "2026-10-10T11:08:13Z",
-        "open_issues": 906
+        "stars": 40222,
+        "last_commit": "2026-12-21T03:45:56Z",
+        "open_issues": 935
       },
       "category": "dev",
       "categories": [
@@ -6639,9 +6745,9 @@
       "switching_difficulty": "easy",
       "domain": "pocketbase.io",
       "health": {
-        "stars": 61347,
-        "last_commit": "2026-10-08T16:38:14Z",
-        "open_issues": 19
+        "stars": 61568,
+        "last_commit": "2026-10-26T18:07:11Z",
+        "open_issues": 1
       },
       "category": "dev",
       "categories": [
@@ -6688,9 +6794,9 @@
       "switching_difficulty": "moderate",
       "domain": "goauthentik.io",
       "health": {
-        "stars": 25910,
-        "last_commit": "2026-10-10T22:55:55Z",
-        "open_issues": 1112
+        "stars": 26722,
+        "last_commit": "2026-12-21T03:09:28Z",
+        "open_issues": 1019
       },
       "category": "dev",
       "categories": [
@@ -6946,9 +7052,9 @@
       "switching_difficulty": "moderate",
       "domain": "julialang.org",
       "health": {
-        "stars": 49202,
-        "last_commit": "2026-10-11T03:28:25Z",
-        "open_issues": 4685
+        "stars": 49339,
+        "last_commit": "2026-12-20T20:53:29Z",
+        "open_issues": 4405
       },
       "category": "dev",
       "categories": [
@@ -7060,9 +7166,9 @@
       "switching_difficulty": "easy",
       "domain": "github.com",
       "health": {
-        "stars": 15801,
-        "last_commit": "2026-10-10T12:57:58Z",
-        "open_issues": 391
+        "stars": 17005,
+        "last_commit": "2026-12-19T12:13:46Z",
+        "open_issues": 426
       },
       "category": "utilities",
       "categories": [
@@ -7104,9 +7210,9 @@
       "switching_difficulty": "moderate",
       "domain": "mac.getutm.app",
       "health": {
-        "stars": 35818,
-        "last_commit": "2026-09-25T01:53:47Z",
-        "open_issues": 1118
+        "stars": 37420,
+        "last_commit": "2026-11-18T09:02:56Z",
+        "open_issues": 1069
       },
       "category": "utilities",
       "categories": [
@@ -7261,9 +7367,9 @@
       "switching_difficulty": "easy",
       "domain": "getgreenshot.org",
       "health": {
-        "stars": 5169,
-        "last_commit": "2026-10-10T22:05:49Z",
-        "open_issues": 528
+        "stars": 5333,
+        "last_commit": "2026-12-16T20:33:13Z",
+        "open_issues": 580
       },
       "category": "utilities",
       "categories": [
@@ -7446,9 +7552,9 @@
       "switching_difficulty": "moderate",
       "domain": "matomo.org",
       "health": {
-        "stars": 21940,
-        "last_commit": "2026-10-09T19:00:08Z",
-        "open_issues": 2545
+        "stars": 22105,
+        "last_commit": "2026-12-21T03:28:18Z",
+        "open_issues": 2403
       },
       "category": "business",
       "categories": [
@@ -7637,9 +7743,9 @@
       "switching_difficulty": "moderate",
       "domain": "n8n.io",
       "health": {
-        "stars": 206942,
-        "last_commit": "2026-10-10T21:12:27Z",
-        "open_issues": 1174
+        "stars": 214808,
+        "last_commit": "2026-12-21T02:37:42Z",
+        "open_issues": 1152
       },
       "category": "business",
       "categories": [
@@ -7758,9 +7864,9 @@
       "switching_difficulty": "easy",
       "domain": "ollama.com",
       "health": {
-        "stars": 182677,
-        "last_commit": "2026-10-11T03:51:34Z",
-        "open_issues": 4242
+        "stars": 190893,
+        "last_commit": "2026-12-21T03:55:18Z",
+        "open_issues": 5294
       },
       "category": "dev",
       "categories": [
@@ -7849,9 +7955,9 @@
       "switching_difficulty": "easy",
       "domain": "jan.ai",
       "health": {
-        "stars": 44880,
-        "last_commit": "2026-10-10T02:57:20Z",
-        "open_issues": 546
+        "stars": 46779,
+        "last_commit": "2026-11-23T07:01:13Z",
+        "open_issues": 635
       },
       "category": "dev",
       "categories": [
@@ -7971,9 +8077,9 @@
       "switching_difficulty": "moderate",
       "domain": "continue.dev",
       "health": {
-        "stars": 36173,
-        "last_commit": "2026-10-09T21:22:45Z",
-        "open_issues": 830
+        "stars": 36705,
+        "last_commit": "2026-12-20T11:00:14Z",
+        "open_issues": 897
       },
       "category": "dev",
       "categories": [
@@ -8020,9 +8126,9 @@
       "switching_difficulty": "easy",
       "domain": "affine.pro",
       "health": {
-        "stars": 73373,
-        "last_commit": "2026-10-10T15:28:28Z",
-        "open_issues": 768
+        "stars": 83141,
+        "last_commit": "2026-12-20T22:27:37Z",
+        "open_issues": 675
       },
       "category": "productivity",
       "categories": [
@@ -8069,9 +8175,9 @@
       "switching_difficulty": "easy",
       "domain": "anytype.io",
       "health": {
-        "stars": 8899,
-        "last_commit": "2026-10-03T15:30:43Z",
-        "open_issues": 223
+        "stars": 9230,
+        "last_commit": "2026-12-17T09:01:22Z",
+        "open_issues": 237
       },
       "category": "productivity",
       "categories": [
@@ -8117,7 +8223,7 @@
       "switching_difficulty": "easy",
       "domain": "mozilla.org",
       "health": {
-        "stars": 3692,
+        "stars": 3680,
         "last_commit": "2025-07-09T03:21:12Z",
         "open_issues": 0
       },
@@ -8165,9 +8271,9 @@
       "switching_difficulty": "easy",
       "domain": "brave.com",
       "health": {
-        "stars": 23859,
-        "last_commit": "2026-10-09T16:04:34Z",
-        "open_issues": 11032
+        "stars": 24544,
+        "last_commit": "2026-12-21T00:03:54Z",
+        "open_issues": 12275
       },
       "category": "utilities",
       "categories": [
@@ -8292,9 +8398,9 @@
       "switching_difficulty": "easy",
       "domain": "spotube.krtirtho.dev",
       "health": {
-        "stars": 49762,
-        "last_commit": "2026-10-09T08:51:44Z",
-        "open_issues": 869
+        "stars": 51458,
+        "last_commit": "2026-12-20T12:48:33Z",
+        "open_issues": 463
       },
       "category": "media",
       "categories": [
@@ -8341,8 +8447,8 @@
       "switching_difficulty": "easy",
       "domain": "videolan.org",
       "health": {
-        "stars": 19941,
-        "last_commit": "2026-10-10T19:31:50Z",
+        "stars": 20884,
+        "last_commit": "2026-12-20T20:01:36Z",
         "open_issues": 2
       },
       "category": "media",
@@ -8386,9 +8492,9 @@
       "switching_difficulty": "easy",
       "domain": "nuclear.js.org",
       "health": {
-        "stars": 18651,
-        "last_commit": "2026-10-06T13:06:45Z",
-        "open_issues": 3
+        "stars": 19203,
+        "last_commit": "2026-12-20T01:31:00Z",
+        "open_issues": 7
       },
       "category": "media",
       "categories": [
@@ -8433,9 +8539,9 @@
       "switching_difficulty": "easy",
       "domain": "ublockorigin.com",
       "health": {
-        "stars": 68478,
-        "last_commit": "2026-10-10T21:51:55Z",
-        "open_issues": 15
+        "stars": 70402,
+        "last_commit": "2026-12-20T23:18:32Z",
+        "open_issues": 17
       },
       "category": "security",
       "categories": [
@@ -8593,9 +8699,9 @@
       "switching_difficulty": "easy",
       "domain": "motrix.app",
       "health": {
-        "stars": 56373,
-        "last_commit": "2026-10-10T15:01:00Z",
-        "open_issues": 148
+        "stars": 59905,
+        "last_commit": "2026-12-19T06:37:13Z",
+        "open_issues": 173
       },
       "category": "utilities",
       "categories": [
@@ -8675,9 +8781,9 @@
       "switching_difficulty": "easy",
       "domain": "handbrake.fr",
       "health": {
-        "stars": 24619,
-        "last_commit": "2026-10-10T20:16:17Z",
-        "open_issues": 295
+        "stars": 25457,
+        "last_commit": "2026-12-20T17:47:33Z",
+        "open_issues": 303
       },
       "category": "video",
       "categories": [
@@ -8756,9 +8862,9 @@
       "switching_difficulty": "moderate",
       "domain": "godotengine.org",
       "health": {
-        "stars": 118235,
-        "last_commit": "2026-10-09T20:18:11Z",
-        "open_issues": 18863
+        "stars": 122574,
+        "last_commit": "2026-12-18T21:57:18Z",
+        "open_issues": 19293
       },
       "category": "dev",
       "categories": [
@@ -8802,9 +8908,9 @@
       "switching_difficulty": "moderate",
       "domain": "gnucash.org",
       "health": {
-        "stars": 4370,
-        "last_commit": "2026-10-10T23:33:59Z",
-        "open_issues": 40
+        "stars": 4459,
+        "last_commit": "2026-12-20T19:06:52Z",
+        "open_issues": 57
       },
       "category": "business",
       "categories": [
@@ -8884,9 +8990,9 @@
       "switching_difficulty": "easy",
       "domain": "taiga.io",
       "health": {
-        "stars": 382,
-        "last_commit": "2026-10-07T13:36:16Z",
-        "open_issues": 140
+        "stars": 387,
+        "last_commit": "2026-12-14T12:11:53Z",
+        "open_issues": 145
       },
       "category": "productivity",
       "categories": [
@@ -8934,9 +9040,9 @@
       "switching_difficulty": "moderate",
       "domain": "openproject.org",
       "health": {
-        "stars": 16379,
-        "last_commit": "2026-10-10T16:49:36Z",
-        "open_issues": 299
+        "stars": 18493,
+        "last_commit": "2026-12-21T03:37:14Z",
+        "open_issues": 365
       },
       "category": "productivity",
       "categories": [
@@ -8987,9 +9093,9 @@
       "switching_difficulty": "moderate",
       "domain": "defold.com",
       "health": {
-        "stars": 6355,
-        "last_commit": "2026-10-10T22:36:23Z",
-        "open_issues": 943
+        "stars": 6535,
+        "last_commit": "2026-12-20T20:19:46Z",
+        "open_issues": 884
       },
       "category": "dev",
       "categories": [
@@ -9068,9 +9174,9 @@
       "switching_difficulty": "moderate",
       "domain": "stride3d.net",
       "health": {
-        "stars": 7853,
-        "last_commit": "2026-10-10T20:20:25Z",
-        "open_issues": 710
+        "stars": 8020,
+        "last_commit": "2026-12-21T03:22:34Z",
+        "open_issues": 679
       },
       "category": "dev",
       "categories": [
@@ -9116,9 +9222,9 @@
       "switching_difficulty": "moderate",
       "domain": "raylib.com",
       "health": {
-        "stars": 35148,
-        "last_commit": "2026-10-10T19:36:02Z",
-        "open_issues": 11
+        "stars": 36054,
+        "last_commit": "2026-12-19T08:03:28Z",
+        "open_issues": 13
       },
       "category": "dev",
       "categories": [
@@ -9164,9 +9270,9 @@
       "switching_difficulty": "easy",
       "domain": "gdevelop.io",
       "health": {
-        "stars": 27369,
-        "last_commit": "2026-10-10T17:31:12Z",
-        "open_issues": 634
+        "stars": 30327,
+        "last_commit": "2026-12-21T01:05:18Z",
+        "open_issues": 670
       },
       "category": "dev",
       "categories": [
@@ -9249,9 +9355,9 @@
       "switching_difficulty": "moderate",
       "domain": "typst.app",
       "health": {
-        "stars": 56541,
-        "last_commit": "2026-10-09T16:09:32Z",
-        "open_issues": 1305
+        "stars": 57988,
+        "last_commit": "2026-12-20T19:26:08Z",
+        "open_issues": 1369
       },
       "category": "design",
       "categories": [
@@ -9400,6 +9506,11 @@
       },
       "switching_difficulty": "easy",
       "domain": "dust3d.org",
+      "health": {
+        "stars": 3779,
+        "last_commit": "2026-12-20T05:53:20Z",
+        "open_issues": 10
+      },
       "category": "3d-cad",
       "categories": [
         "3d-cad"
@@ -9441,9 +9552,9 @@
       "switching_difficulty": "moderate",
       "domain": "armorpaint.org",
       "health": {
-        "stars": 5356,
-        "last_commit": "2026-10-10T09:08:36Z",
-        "open_issues": 96
+        "stars": 5598,
+        "last_commit": "2026-12-20T11:14:18Z",
+        "open_issues": 85
       },
       "category": "3d-cad",
       "categories": [
@@ -9699,9 +9810,9 @@
       "switching_difficulty": "easy",
       "domain": "voideditor.com",
       "health": {
-        "stars": 28762,
-        "last_commit": "2026-06-02T22:03:55Z",
-        "open_issues": 304
+        "stars": 28678,
+        "last_commit": "2026-12-21T03:48:14Z",
+        "open_issues": 6
       },
       "category": "dev",
       "categories": [
@@ -9744,9 +9855,9 @@
       "switching_difficulty": "moderate",
       "domain": "cline.bot",
       "health": {
-        "stars": 70133,
-        "last_commit": "2026-10-10T18:09:13Z",
-        "open_issues": 1652
+        "stars": 72264,
+        "last_commit": "2026-12-21T02:21:50Z",
+        "open_issues": 1926
       },
       "category": "dev",
       "categories": [
@@ -9789,9 +9900,9 @@
       "switching_difficulty": "moderate",
       "domain": "aider.chat",
       "health": {
-        "stars": 49459,
+        "stars": 50555,
         "last_commit": "2026-05-22T14:02:20Z",
-        "open_issues": 1911
+        "open_issues": 2071
       },
       "category": "dev",
       "categories": [
@@ -9873,9 +9984,9 @@
       "switching_difficulty": "moderate",
       "domain": "vale.sh",
       "health": {
-        "stars": 6229,
-        "last_commit": "2026-10-06T12:36:55Z",
-        "open_issues": 16
+        "stars": 6559,
+        "last_commit": "2026-12-19T14:23:49Z",
+        "open_issues": 11
       },
       "category": "productivity",
       "categories": [
@@ -9958,9 +10069,9 @@
       "switching_difficulty": "moderate",
       "domain": "akaunting.com",
       "health": {
-        "stars": 10175,
-        "last_commit": "2026-10-08T17:43:07Z",
-        "open_issues": 7
+        "stars": 10396,
+        "last_commit": "2026-12-18T15:57:20Z",
+        "open_issues": 5
       },
       "category": "business",
       "categories": [
@@ -10043,9 +10154,9 @@
       "switching_difficulty": "moderate",
       "domain": "dolibarr.org",
       "health": {
-        "stars": 7712,
-        "last_commit": "2026-10-10T17:25:57Z",
-        "open_issues": 1022
+        "stars": 7997,
+        "last_commit": "2026-12-21T03:35:52Z",
+        "open_issues": 802
       },
       "category": "business",
       "categories": [
@@ -10092,9 +10203,9 @@
       "switching_difficulty": "easy",
       "domain": "getgrist.com",
       "health": {
-        "stars": 11931,
-        "last_commit": "2026-10-10T06:14:38Z",
-        "open_issues": 744
+        "stars": 12225,
+        "last_commit": "2026-12-20T17:08:38Z",
+        "open_issues": 793
       },
       "category": "business",
       "categories": [
@@ -10141,9 +10252,9 @@
       "switching_difficulty": "easy",
       "domain": "teable.io",
       "health": {
-        "stars": 21878,
-        "last_commit": "2026-10-11T02:46:54Z",
-        "open_issues": 143
+        "stars": 22117,
+        "last_commit": "2026-12-21T03:24:50Z",
+        "open_issues": 87
       },
       "category": "business",
       "categories": [
@@ -10190,9 +10301,9 @@
       "switching_difficulty": "moderate",
       "domain": "mathesar.org",
       "health": {
-        "stars": 5146,
-        "last_commit": "2026-10-10T23:09:25Z",
-        "open_issues": 315
+        "stars": 5214,
+        "last_commit": "2026-12-20T23:06:10Z",
+        "open_issues": 327
       },
       "category": "business",
       "categories": [
@@ -10238,9 +10349,9 @@
       "switching_difficulty": "easy",
       "domain": "github.com",
       "health": {
-        "stars": 14830,
+        "stars": 15327,
         "last_commit": "2026-06-22T18:49:18Z",
-        "open_issues": 87
+        "open_issues": 103
       },
       "category": "utilities",
       "categories": [
@@ -10324,9 +10435,9 @@
       "switching_difficulty": "easy",
       "domain": "focalboard.com",
       "health": {
-        "stars": 26500,
+        "stars": 26587,
         "last_commit": "2026-05-18T16:05:00Z",
-        "open_issues": 784
+        "open_issues": 782
       },
       "category": "productivity",
       "categories": [
@@ -10374,9 +10485,9 @@
       "switching_difficulty": "moderate",
       "domain": "leantime.io",
       "health": {
-        "stars": 11802,
-        "last_commit": "2026-10-11T02:51:12Z",
-        "open_issues": 237
+        "stars": 12246,
+        "last_commit": "2026-12-21T03:51:15Z",
+        "open_issues": 319
       },
       "category": "productivity",
       "categories": [
@@ -10461,9 +10572,9 @@
       "switching_difficulty": "easy",
       "domain": "github.com",
       "health": {
-        "stars": 44445,
-        "last_commit": "2026-09-30T22:09:42Z",
-        "open_issues": 323
+        "stars": 47358,
+        "last_commit": "2026-12-16T11:17:47Z",
+        "open_issues": 202
       },
       "category": "video",
       "categories": [
@@ -10505,9 +10616,9 @@
       "switching_difficulty": "moderate",
       "domain": "quant-ux.com",
       "health": {
-        "stars": 2729,
-        "last_commit": "2026-10-08T22:15:20Z",
-        "open_issues": 109
+        "stars": 2784,
+        "last_commit": "2026-11-03T21:23:17Z",
+        "open_issues": 108
       },
       "category": "design",
       "categories": [
@@ -10554,9 +10665,9 @@
       "switching_difficulty": "easy",
       "domain": "screenity.io",
       "health": {
-        "stars": 18771,
-        "last_commit": "2026-10-05T14:17:23Z",
-        "open_issues": 11
+        "stars": 19112,
+        "last_commit": "2026-11-25T16:44:28Z",
+        "open_issues": 10
       },
       "category": "video",
       "categories": [
@@ -10638,9 +10749,9 @@
       "switching_difficulty": "easy",
       "domain": "getkap.co",
       "health": {
-        "stars": 19392,
+        "stars": 19455,
         "last_commit": "2024-11-12T15:32:40Z",
-        "open_issues": 261
+        "open_issues": 268
       },
       "category": "video",
       "categories": [
@@ -10682,9 +10793,9 @@
       "switching_difficulty": "easy",
       "domain": "notepad-plus-plus.org",
       "health": {
-        "stars": 29520,
-        "last_commit": "2026-10-10T23:09:04Z",
-        "open_issues": 2916
+        "stars": 30212,
+        "last_commit": "2026-12-19T00:42:49Z",
+        "open_issues": 2928
       },
       "category": "dev",
       "categories": [
@@ -10727,9 +10838,9 @@
       "switching_difficulty": "easy",
       "domain": "pulsar-edit.dev",
       "health": {
-        "stars": 4173,
-        "last_commit": "2026-10-05T17:57:09Z",
-        "open_issues": 327
+        "stars": 4230,
+        "last_commit": "2026-12-19T21:04:00Z",
+        "open_issues": 303
       },
       "category": "dev",
       "categories": [
@@ -10775,9 +10886,9 @@
       "switching_difficulty": "easy",
       "domain": "revolt.chat",
       "health": {
-        "stars": 768,
-        "last_commit": "2026-10-11T03:52:10Z",
-        "open_issues": 284
+        "stars": 795,
+        "last_commit": "2026-12-21T01:43:07Z",
+        "open_issues": 247
       },
       "category": "communication",
       "categories": [
@@ -10862,9 +10973,9 @@
       "switching_difficulty": "easy",
       "domain": "joinmastodon.org",
       "health": {
-        "stars": 50371,
-        "last_commit": "2026-10-10T13:09:50Z",
-        "open_issues": 4595
+        "stars": 50760,
+        "last_commit": "2026-12-20T15:48:04Z",
+        "open_issues": 4748
       },
       "category": "communication",
       "categories": [
@@ -10910,9 +11021,9 @@
       "switching_difficulty": "easy",
       "domain": "bsky.app",
       "health": {
-        "stars": 18333,
-        "last_commit": "2026-10-10T12:38:06Z",
-        "open_issues": 2400
+        "stars": 18461,
+        "last_commit": "2026-12-21T02:16:14Z",
+        "open_issues": 2528
       },
       "category": "communication",
       "categories": [
@@ -10958,7 +11069,7 @@
       "switching_difficulty": "moderate",
       "domain": "nostr.com",
       "health": {
-        "stars": 12083,
+        "stars": 12184,
         "last_commit": "2025-06-27T20:23:51Z",
         "open_issues": 64
       },
@@ -11001,8 +11112,8 @@
       "switching_difficulty": "easy",
       "domain": "openstreetmap.org",
       "health": {
-        "stars": 2841,
-        "last_commit": "2026-10-09T09:13:22Z",
+        "stars": 2925,
+        "last_commit": "2026-12-20T18:56:12Z",
         "open_issues": 665
       },
       "category": "utilities",
@@ -11045,9 +11156,9 @@
       "switching_difficulty": "easy",
       "domain": "organicmaps.app",
       "health": {
-        "stars": 15638,
-        "last_commit": "2026-10-10T21:17:35Z",
-        "open_issues": 3564
+        "stars": 16391,
+        "last_commit": "2026-12-20T22:27:01Z",
+        "open_issues": 3897
       },
       "category": "utilities",
       "categories": [
@@ -11089,9 +11200,9 @@
       "switching_difficulty": "moderate",
       "domain": "osmand.net",
       "health": {
-        "stars": 6070,
-        "last_commit": "2026-10-10T18:52:15Z",
-        "open_issues": 3490
+        "stars": 6191,
+        "last_commit": "2026-12-20T23:52:27Z",
+        "open_issues": 3583
       },
       "category": "utilities",
       "categories": [
@@ -11132,9 +11243,9 @@
       "switching_difficulty": "easy",
       "domain": "ulauncher.io",
       "health": {
-        "stars": 4525,
-        "last_commit": "2026-10-10T22:04:11Z",
-        "open_issues": 87
+        "stars": 4545,
+        "last_commit": "2026-11-05T20:49:49Z",
+        "open_issues": 91
       },
       "category": "utilities",
       "categories": [
@@ -11175,9 +11286,9 @@
       "switching_difficulty": "easy",
       "domain": "flowlauncher.com",
       "health": {
-        "stars": 15742,
-        "last_commit": "2026-10-10T20:26:54Z",
-        "open_issues": 312
+        "stars": 16380,
+        "last_commit": "2026-12-19T10:38:57Z",
+        "open_issues": 376
       },
       "category": "utilities",
       "categories": [
@@ -11218,9 +11329,9 @@
       "switching_difficulty": "easy",
       "domain": "albertlauncher.github.io",
       "health": {
-        "stars": 8005,
-        "last_commit": "2026-09-27T11:24:10Z",
-        "open_issues": 7
+        "stars": 8020,
+        "last_commit": "2026-11-03T22:35:46Z",
+        "open_issues": 9
       },
       "category": "utilities",
       "categories": [
@@ -11262,9 +11373,9 @@
       "switching_difficulty": "easy",
       "domain": "formbricks.com",
       "health": {
-        "stars": 13082,
-        "last_commit": "2026-10-10T21:18:33Z",
-        "open_issues": 181
+        "stars": 13423,
+        "last_commit": "2026-12-21T03:53:08Z",
+        "open_issues": 163
       },
       "category": "business",
       "categories": [
@@ -11311,9 +11422,9 @@
       "switching_difficulty": "easy",
       "domain": "typebot.io",
       "health": {
-        "stars": 10526,
-        "last_commit": "2026-10-07T09:05:00Z",
-        "open_issues": 16
+        "stars": 10772,
+        "last_commit": "2026-12-20T23:35:35Z",
+        "open_issues": 30
       },
       "category": "business",
       "categories": [
@@ -11399,9 +11510,9 @@
       "switching_difficulty": "moderate",
       "domain": "limesurvey.org",
       "health": {
-        "stars": 3761,
-        "last_commit": "2026-10-11T03:55:02Z",
-        "open_issues": 66
+        "stars": 3822,
+        "last_commit": "2026-12-18T20:51:56Z",
+        "open_issues": 95
       },
       "category": "business",
       "categories": [
@@ -11448,8 +11559,8 @@
       "switching_difficulty": "easy",
       "domain": "wordpress.org",
       "health": {
-        "stars": 21469,
-        "last_commit": "2026-10-10T22:33:06Z",
+        "stars": 21599,
+        "last_commit": "2026-12-20T20:01:08Z",
         "open_issues": 3
       },
       "category": "business",
@@ -11497,9 +11608,9 @@
       "switching_difficulty": "moderate",
       "domain": "ghost.org",
       "health": {
-        "stars": 55511,
-        "last_commit": "2026-10-11T02:49:04Z",
-        "open_issues": 184
+        "stars": 56069,
+        "last_commit": "2026-12-21T03:54:33Z",
+        "open_issues": 384
       },
       "category": "business",
       "categories": [
@@ -11547,9 +11658,9 @@
       "switching_difficulty": "moderate",
       "domain": "gohugo.io",
       "health": {
-        "stars": 90082,
-        "last_commit": "2026-10-09T17:20:51Z",
-        "open_issues": 207
+        "stars": 90791,
+        "last_commit": "2026-12-20T10:02:14Z",
+        "open_issues": 242
       },
       "category": "business",
       "categories": [
@@ -11592,9 +11703,9 @@
       "switching_difficulty": "easy",
       "domain": "getpublii.com",
       "health": {
-        "stars": 7335,
-        "last_commit": "2026-10-09T19:38:29Z",
-        "open_issues": 305
+        "stars": 7440,
+        "last_commit": "2026-12-15T19:15:46Z",
+        "open_issues": 307
       },
       "category": "business",
       "categories": [
@@ -11637,9 +11748,9 @@
       "switching_difficulty": "easy",
       "domain": "xournalpp.github.io",
       "health": {
-        "stars": 15495,
-        "last_commit": "2026-10-11T02:07:19Z",
-        "open_issues": 1257
+        "stars": 15846,
+        "last_commit": "2026-12-21T01:30:41Z",
+        "open_issues": 1273
       },
       "category": "productivity",
       "categories": [
@@ -11682,9 +11793,9 @@
       "switching_difficulty": "easy",
       "domain": "flathub.org",
       "health": {
-        "stars": 11748,
-        "last_commit": "2026-10-09T16:00:18Z",
-        "open_issues": 444
+        "stars": 12002,
+        "last_commit": "2026-12-17T19:29:27Z",
+        "open_issues": 443
       },
       "category": "productivity",
       "categories": [
@@ -11730,9 +11841,9 @@
       "switching_difficulty": "easy",
       "domain": "saber.adil.hanney.org",
       "health": {
-        "stars": 4901,
-        "last_commit": "2026-10-02T16:58:16Z",
-        "open_issues": 406
+        "stars": 5193,
+        "last_commit": "2026-12-21T00:08:19Z",
+        "open_issues": 435
       },
       "category": "productivity",
       "categories": [
@@ -11814,9 +11925,9 @@
       "switching_difficulty": "moderate",
       "domain": "audiobookshelf.org",
       "health": {
-        "stars": 14607,
-        "last_commit": "2026-10-05T22:45:25Z",
-        "open_issues": 1220
+        "stars": 15393,
+        "last_commit": "2026-12-20T17:20:53Z",
+        "open_issues": 1303
       },
       "category": "media",
       "categories": [
@@ -11981,7 +12092,7 @@
       "switching_difficulty": "easy",
       "domain": "speedcrunch.org",
       "health": {
-        "stars": 290,
+        "stars": 292,
         "last_commit": "2026-10-04T16:54:58Z",
         "open_issues": 0
       },
@@ -12025,9 +12136,9 @@
       "switching_difficulty": "easy",
       "domain": "dub.co",
       "health": {
-        "stars": 24872,
-        "last_commit": "2026-10-10T16:05:26Z",
-        "open_issues": 106
+        "stars": 25335,
+        "last_commit": "2026-12-17T06:26:53Z",
+        "open_issues": 67
       },
       "category": "business",
       "categories": [
@@ -12074,9 +12185,9 @@
       "switching_difficulty": "easy",
       "domain": "kutt.it",
       "health": {
-        "stars": 11149,
-        "last_commit": "2026-09-03T06:31:18Z",
-        "open_issues": 83
+        "stars": 11249,
+        "last_commit": "2026-10-19T07:55:33Z",
+        "open_issues": 105
       },
       "category": "business",
       "categories": [
@@ -12123,7 +12234,7 @@
       "switching_difficulty": "easy",
       "domain": "biodrop.io",
       "health": {
-        "stars": 5682,
+        "stars": 5669,
         "last_commit": "2024-07-01T07:13:31Z",
         "open_issues": 71
       },
@@ -12216,9 +12327,9 @@
       "switching_difficulty": "moderate",
       "domain": "passbolt.com",
       "health": {
-        "stars": 6151,
-        "last_commit": "2026-10-08T15:20:04Z",
-        "open_issues": 26
+        "stars": 6281,
+        "last_commit": "2026-12-10T12:10:07Z",
+        "open_issues": 27
       },
       "category": "security",
       "categories": [
@@ -12265,9 +12376,9 @@
       "switching_difficulty": "moderate",
       "domain": "github.com",
       "health": {
-        "stars": 68821,
-        "last_commit": "2026-10-10T17:58:41Z",
-        "open_issues": 92
+        "stars": 72962,
+        "last_commit": "2026-12-20T23:41:27Z",
+        "open_issues": 55
       },
       "category": "security",
       "categories": [

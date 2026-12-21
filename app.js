@@ -1,4 +1,4 @@
-import db from './data.js?v=12';
+import db from './data.js?v=21';
 import { cardHtml, dealHtml, displayAdHtml, developerAdHtml, esc, CATEGORIES, PLATFORMS, formatStars } from './card.mjs?v=12';
 
 const appsById = Object.fromEntries(db.apps.map((a) => [a.id, a]));
@@ -604,9 +604,7 @@ const getAdUnitResults = () => {
 
 };
 
-function triggerAdSense() {
-  // Pure affiliate banner architecture — no external ad scripts needed
-}
+
 
 const showResults = (headerHtml, resultsList, { shouldScroll = false } = {}) => {
   currentResults = resultsList;
@@ -627,7 +625,7 @@ const showResults = (headerHtml, resultsList, { shouldScroll = false } = {}) => 
 
   bindResultsEvents();
   updateStackUI();
-  triggerAdSense(resultsArea);
+
   if (shouldScroll) {
     resultsArea.scrollIntoView({ behavior: 'smooth', block: 'start' });
   }
@@ -966,7 +964,7 @@ function handleSearch(query) {
   };
 
   // 1. Apps & Alternatives
-  const matchedApps = db.apps.filter((a) => hasAlts(a) && (matchStr(a.name) || matchStr(a.id) || matchStr(a.vendor)));
+  const matchedApps = db.apps.filter((a) => hasAlts(a) && (matchStr(a.name) || matchStr(a.id) || matchStr(a.vendor) || (a.aliases || []).some(matchStr)));
   const appIds = new Set(matchedApps.map((a) => a.id));
   const byReplace = db.alternatives.filter((alt) => (alt.replaces || []).some((id) => appIds.has(id)));
   const byName = db.alternatives.filter((alt) => !byReplace.includes(alt) &&
@@ -1064,7 +1062,7 @@ function handleSearch(query) {
   bindBack();
   updateStackUI();
   alignSearchBar();
-  triggerAdSense(resultsArea);
+
 }
 
 

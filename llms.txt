@@ -37,7 +37,7 @@
 - [Free alternatives to Final Cut Pro](https://appsolutelyfree.com/alternatives/final-cut-pro/): Kdenlive, Shotcut, OpenShot, DaVinci Resolve.
 - [Free alternatives to Camtasia](https://appsolutelyfree.com/alternatives/camtasia/): OpenShot, OBS Studio, Clipchamp, Loom.
 - [Free alternatives to Adobe Audition](https://appsolutelyfree.com/alternatives/adobe-audition/): Audacity, Ardour, Ocenaudio.
-- [Free alternatives to FL Studio](https://appsolutelyfree.com/alternatives/fl-studio/): LMMS, GarageBand, Cakewalk by BandLab, BandLab.
+- [Free alternatives to FL Studio](https://appsolutelyfree.com/alternatives/fl-studio/): Gridline, LYNX SHARE, Synkopa, LMMS.
 - [Free alternatives to Ableton Live](https://appsolutelyfree.com/alternatives/ableton-live/): Ardour, GarageBand, Cakewalk by BandLab, BandLab.
 - [Free alternatives to Sibelius](https://appsolutelyfree.com/alternatives/sibelius/): MuseScore, LilyPond, Flat.io, Noteflight.
 - [Free alternatives to AutoCAD](https://appsolutelyfree.com/alternatives/autocad/): FreeCAD, LibreCAD, Fusion (personal use), SketchUp Free.

@@ -3,7 +3,7 @@
 > Full plain-text catalog of 74 commercial software products and 267 verified free and open-source alternatives.
 > Canonical URL: https://appsolutelyfree.com/
 > Published by: Yishay Stewart-Mitchell (Jamaica, Queens, NY)
-> Updated: 2026-10-12
+> Updated: 2026-12-21
 
 ---
 
@@ -460,7 +460,25 @@
 - Category: Audio & Music
 - Typical Commercial Price: Paid editions
 - Comparison URL: https://appsolutelyfree.com/alternatives/fl-studio/
-- Verified Free Alternatives (4 tools):
+- Verified Free Alternatives (7 tools):
+  * **Gridline** [https://github.com/lolitemaultes/Gridline]
+    - Platforms: windows, macos, linux
+    - License: GPL-3.0 (Repo: https://github.com/lolitemaultes/Gridline)
+    - Summary: Open a copy of an FL Studio project and edit patterns, notes and mixer channels. Save back to .flp for another session.
+    - Advantages: Reads and writes .flp projects
+    - Limitations / Trade-offs: Compare the mix against a reference bounce. Instrument translations can sound different.
+  * **LYNX SHARE** [https://github.com/Ka1-S/LYNX-SHARE]
+    - Platforms: windows, macos, linux
+    - License: AGPL-3.0 (Repo: https://github.com/Ka1-S/LYNX-SHARE)
+    - Summary: Bring FL Studio and Ableton Live projects into one workstation. Switch layouts as you move from arranging to mixing.
+    - Advantages: Imports .flp and .als files
+    - Limitations / Trade-offs: This is beta software. Keep the original session and export stems first.
+  * **Synkopa** [https://github.com/miskibin/synkopa]
+    - Platforms: linux
+    - License: AGPL-3.0 (Repo: https://github.com/miskibin/synkopa)
+    - Summary: Start a beat in a channel rack, edit notes in a piano roll and arrange the patterns into a song.
+    - Advantages: Pattern sequencing and vocal tuning
+    - Limitations / Trade-offs: Choose this for the workflow. Check project compatibility before moving a library.
   * **LMMS** [https://lmms.io/]
     - Platforms: windows, macos, linux
     - License: GPL-2.0 (Repo: https://github.com/LMMS/lmms)

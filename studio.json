@@ -1,0 +1,5 @@
+[
+ ["Gridline","lolitemaultes/Gridline","GPL-3.0","Open a copy of an FL Studio project and edit patterns, notes and mixer channels. Save back to .flp for another session.","Reads and writes .flp projects","Compare the mix against a reference bounce. Instrument translations can sound different.",["windows","macos","linux"]],
+ ["LYNX SHARE","Ka1-S/LYNX-SHARE","AGPL-3.0","Bring FL Studio and Ableton Live projects into one workstation. Switch layouts as you move from arranging to mixing.","Imports .flp and .als files","This is beta software. Keep the original session and export stems first.",["windows","macos","linux"]],
+ ["Synkopa","miskibin/synkopa","AGPL-3.0","Start a beat in a channel rack, edit notes in a piano roll and arrange the patterns into a song.","Pattern sequencing and vocal tuning","Choose this for the workflow. Check project compatibility before moving a library.",["linux"]]
+]
