@@ -3,8 +3,8 @@
   const footer = document.querySelector('.site-footer');
   if (!footer) return;
   const settings = document.createElement('button');
-  settings.className = 'adbutton';
-  settings.textContent = 'Ad settings';
+  settings.className = 'btn';
+  settings.textContent = 'Privacy choices';
   footer.append(settings);
   const panel = document.createElement('aside');
   panel.className = 'adchoice';
