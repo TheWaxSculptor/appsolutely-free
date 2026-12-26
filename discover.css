@@ -1,5 +1,12 @@
-.topbar .brand{white-space:nowrap;flex-shrink:0}
-.topbar .topbar-links{flex-wrap:nowrap;overflow:auto;min-width:0;white-space:nowrap;gap:1.1rem;scrollbar-width:thin}
+.topbar .brand{white-space:nowrap;flex-shrink:0;min-width:0}
+@media (min-width: 901px) {
+  .topbar{flex-wrap:nowrap;max-width:100%}
+  .topbar .topbar-links{flex:1 1 auto;flex-wrap:nowrap;overflow-x:auto;min-width:0;max-width:100%;white-space:nowrap;gap:1.1rem;scrollbar-width:thin}
+}
+@media (max-width: 900px) {
+  .topbar{flex-wrap:wrap;max-width:100%;overflow:visible}
+  .topbar .topbar-links{flex-wrap:wrap;overflow:visible;min-width:0;max-width:100%;width:100%;white-space:normal;gap:.45rem .7rem}
+}
 .topbar-links a:nth-child(-n+2){color:#7dd3fc}
 .discover,.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:16px;margin:20px 0 42px}
 .spot,.lab article,.adchoice{border:1px solid #303b50;border-radius:18px;padding:22px;background:#121924;color:#bccadd;line-height:1.55;font-size:15px}

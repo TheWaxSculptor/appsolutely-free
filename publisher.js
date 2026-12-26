@@ -5,7 +5,7 @@
   // Strengthen consent panel — make it more visible
   const panel = document.createElement('aside');
   panel.className = 'adchoice';
-  panel.style.cssText = 'position:fixed;bottom:1rem;left:50%;transform:translateX(-50%);z-index:1000;background:#fff;border:1px solid #ddd;border-radius:8px;padding:1rem 1.25rem;box-shadow:0 8px 30px rgba(0,0,0,.15);max-width:520px;font-size:.9rem;line-height:1.45;';
+  panel.style.cssText = 'position:fixed;bottom:1rem;left:0.75rem;right:0.75rem;width:auto;max-width:520px;margin:0 auto;z-index:1000;background:#fff;border:1px solid #ddd;border-radius:8px;padding:1rem 1.25rem;box-shadow:0 8px 30px rgba(0,0,0,.15);font-size:.9rem;line-height:1.45;box-sizing:border-box;';
   panel.innerHTML = `
     <strong style="display:block;margin-bottom:.35rem;">Support this free site?</strong>
     Allow Google ads to help keep Appsolutely Free running. Google may use cookies to show relevant ads. Your choice is saved on this device.

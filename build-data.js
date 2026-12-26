@@ -5,7 +5,7 @@ const { loadAll, root } = require('./scripts/load-all');
 
 const SITE = 'https://appsolutelyfree.com';
 const AWIN_AFFID = '2867391';
-const VERSION = '17';
+const VERSION = '18';
 
 async function main() {
   const { cardHtml, dealHtml, displayAdHtml, developerAdHtml, esc, CATEGORIES, categoryById } = await import('./card.mjs');
