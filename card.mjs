@@ -71,8 +71,8 @@ export function cardHtml(alt, appsById = {}, opts = {}) {
   const pros = (alt.pros || []).slice(0, 3).map((p) => `<li>${esc(p)}</li>`).join('');
   const cons = (alt.cons || []).slice(0, 2).map((c) => `<li>${esc(c)}</li>`).join('');
   const shot = alt.screenshot
-    ? `<img class="shot-img" src="${base}${esc(alt.screenshot)}" alt="Screenshot of ${esc(alt.name)}" loading="lazy" width="800" height="500" onerror="this.parentNode.classList.add('no-shot');this.remove()">`
-    : '';
+    ? `<div class="shot"><img class="shot-img" src="${base}${esc(alt.screenshot)}" alt="Screenshot of ${esc(alt.name)}" loading="lazy" width="800" height="500" onerror="this.parentNode.classList.add('no-shot');this.style.display='none';"></div>`
+    : `<div class="shot no-shot"><span class="no-shot-label">${esc(alt.name || 'App')}</span></div>`;
   const icon = alt.domain
     ? `<img class="app-icon" src="https://www.google.com/s2/favicons?domain=${esc(alt.domain)}&sz=64" alt="" width="40" height="40" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'app-icon app-icon-fallback',textContent:'${initial}'}))">`
     : `<span class="app-icon app-icon-fallback">${initial}</span>`;
