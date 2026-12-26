@@ -1,22 +1,22 @@
-/* Hypebeast-inspired light override — cleaner, tighter nav */
+/* Light mode (default) — Hypebeast-inspired */
 :root {
-  --bg-color: #ffffff !important;
-  --text-primary: #111111 !important;
-  --text-secondary: #444444 !important;
-  --text-muted: #666666 !important;
-  --accent-color: #e10600 !important;
-  --accent-gold: #e10600 !important;
-  --border-medium: rgba(0,0,0,0.12) !important;
-  --border-subtle: rgba(0,0,0,0.06) !important;
+  --bg-color: #ffffff;
+  --text-primary: #111111;
+  --text-secondary: #333333;
+  --text-muted: #555555;
+  --accent-color: #e10600;
+  --border-medium: rgba(0,0,0,0.12);
+  --border-subtle: rgba(0,0,0,0.06);
+  --card-bg: #ffffff;
 }
 body {
-  background: #ffffff !important;
+  background: var(--bg-color) !important;
   background-image: none !important;
-  color: #111 !important;
+  color: var(--text-primary) !important;
 }
 .topbar {
-  background: #ffffff !important;
-  border-bottom: 1px solid #e5e5e5 !important;
+  background: var(--bg-color) !important;
+  border-bottom: 1px solid var(--border-medium) !important;
   box-shadow: none !important;
   padding: 0.65rem 1.25rem !important;
   overflow: hidden !important;
@@ -26,7 +26,7 @@ body {
   font-weight: 700 !important;
   letter-spacing: 0.02em !important;
 }
-.brand, .brand span { color: #111 !important; text-transform: uppercase; }
+.brand, .brand span { color: var(--text-primary) !important; text-transform: uppercase; }
 .topbar-links {
   gap: 0.9rem !important;
   flex-wrap: nowrap !important;
@@ -36,7 +36,7 @@ body {
 }
 .topbar-links::-webkit-scrollbar { display: none !important; }
 .topbar-links a {
-  color: #333 !important;
+  color: var(--text-secondary) !important;
   text-transform: uppercase;
   font-size: 0.68rem !important;
   font-weight: 500 !important;
@@ -44,29 +44,66 @@ body {
   white-space: nowrap !important;
   text-decoration: none !important;
 }
-.topbar-links a:hover { color: #e10600 !important; }
-.hero-title, .page-head h1 { text-transform: uppercase; letter-spacing: -0.045em; }
-.alt-card, .glass-panel, .category-card {
-  background: #fff !important;
-  border: 1px solid #e5e5e5 !important;
+.topbar-links a:hover { color: var(--accent-color) !important; }
+.hero-title, .page-head h1 { text-transform: uppercase; letter-spacing: -0.045em; color: var(--text-primary) !important; }
+.alt-card, .glass-panel, .category-card, .founder-card {
+  background: var(--card-bg) !important;
+  border: 1px solid var(--border-medium) !important;
   border-radius: 0 !important;
   box-shadow: none !important;
+  color: var(--text-primary) !important;
 }
-.alt-card:hover { border-color: #111 !important; transform: translateY(-3px); }
+.alt-card:hover { border-color: var(--text-primary) !important; transform: translateY(-3px); }
 .shot { background: #f5f5f5 !important; }
+.founder-heading, .founder-story, .founder-intro, .founder-name {
+  color: var(--text-primary) !important;
+}
+.founder-heading .grad-gold, .grad-gold {
+  color: var(--accent-color) !important;
+  -webkit-text-fill-color: var(--accent-color) !important;
+  background: none !important;
+}
+/* Fix faint quote visibility */
+.founder-heading {
+  color: #111 !important;
+  opacity: 1 !important;
+}
+blockquote, .founder-quote, [class*="quote"] {
+  color: #222 !important;
+  opacity: 1 !important;
+}
 
-/* Clean fallback for missing screenshots */
-.shot.no-shot, .shot:empty {
-  background: #f7f7f7 !important;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  min-height: 160px;
-  color: #aaa;
-  font-size: 2rem;
-  font-weight: 600;
+/* Dark mode */
+body.dark {
+  --bg-color: #0a0a0a;
+  --text-primary: #f5f5f5;
+  --text-secondary: #cccccc;
+  --text-muted: #999999;
+  --border-medium: rgba(255,255,255,0.12);
+  --border-subtle: rgba(255,255,255,0.06);
+  --card-bg: #141414;
 }
-.shot.no-shot::before {
-  content: "◆";
-  opacity: 0.3;
+body.dark .topbar,
+body.dark .alt-card,
+body.dark .glass-panel,
+body.dark .category-card,
+body.dark .founder-card {
+  background: var(--card-bg) !important;
+  color: var(--text-primary) !important;
 }
+body.dark .shot { background: #1a1a1a !important; }
+body.dark .founder-heading { color: #f5f5f5 !important; }
+
+/* Theme toggle button */
+.theme-toggle {
+  background: none;
+  border: 1px solid var(--border-medium);
+  color: var(--text-primary);
+  padding: 0.3rem 0.6rem;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  cursor: pointer;
+  border-radius: 2px;
+}
+.theme-toggle:hover { border-color: var(--accent-color); color: var(--accent-color); }
