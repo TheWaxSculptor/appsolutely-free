@@ -1485,3 +1485,10 @@ document.addEventListener('ea-ad-empty', () => {
   const fallback = document.getElementById('eaFallbackCard');
   if (fallback) fallback.style.display = 'block';
 });
+
+window.addEventListener('pageshow', event => {
+  if (event.persisted) updateStackUI();
+});
+window.addEventListener('storage', event => {
+  if (event.key === STACK_KEY || event.key === null) updateStackUI();
+});

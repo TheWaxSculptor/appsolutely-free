@@ -22,6 +22,7 @@ function render(){
     <p>${esc((a.platforms||[]).map(id=>PLATFORMS.find(p=>p.id===id)?.label||id).join(' · '))}</p>
     <div class="links"><a href="${esc(a.website)}">${a.repo?.url===a.website?'Source':'Project'} ↗</a>
     ${a.repo?.url && a.repo.url!==a.website?'<a href="'+esc(a.repo.url)+'">Source ↗</a>':''}
+    <a href="/compare.html#${encodeURIComponent(a.id)}">Compare</a>
     <a href="/?q=${encodeURIComponent(a.name)}">Details</a></div></article>`).join('');
 }
 query.oninput = category.onchange = platform.onchange = render;

@@ -168,3 +168,38 @@ if (!document.getElementById('appSearch') && document.querySelector('.bookmark-b
     });
   }
 }
+
+// Keep the same comparison entry points on static pages and live search results.
+(() => {
+  document.querySelector('.masthead .sections > div')?.insertAdjacentHTML('afterbegin','<a href="/compare.html">Compare apps</a>');
+  function addLinks(root) {
+    for (const button of root.querySelectorAll('.alt-card .report-btn[data-id]')) {
+      if (button.parentElement.querySelector('.compare-link')) continue;
+      const link = document.createElement('a');
+      link.className = 'compare-link';
+      link.href = '/compare.html#' + encodeURIComponent(button.dataset.id);
+      link.style.cssText = 'display:inline-block;padding:9px 0;font-weight:600;font-size:14px;text-underline-offset:3px';
+      link.textContent = 'Compare →';
+      link.setAttribute('aria-label','Compare ' + button.dataset.name);
+      button.before(link);
+      const card = button.closest('.alt-card');
+      const empty = card.querySelector('a.shot.no-shot');
+      if (empty) {
+        const type = card.dataset.opensource === 'true' ? 'Open source' : 'Software';
+        const badge = document.createElement('span');
+        badge.textContent = type + '  /  ' + (card.querySelector('.alt-meta > span:not(.stars):not(.last-checked)')?.textContent.trim() || 'View project');
+        badge.style.cssText = 'font:600 12px/1.4 Arial;letter-spacing:.04em;text-transform:uppercase';
+        const title = document.createElement('strong');
+        title.textContent = card.dataset.name;
+        title.style.cssText = 'font:700 32px/1.05 Arial;letter-spacing:-.05em;overflow-wrap:anywhere';
+        empty.replaceChildren(badge,title);
+        empty.style.cssText = 'aspect-ratio:auto;display:grid;gap:14px;padding:24px;text-decoration:none;background:#ebeae5;color:#171717;border-top:4px solid #cd3928';
+      }
+    }
+  }
+  addLinks(document);
+  const area = document.getElementById('resultsArea');
+  if (area) new MutationObserver(changes => {
+    if (changes.some(change => [...change.addedNodes].some(n => n.nodeType === 1 && !n.matches('.compare-link')))) addLinks(area);
+  }).observe(area,{childList:true,subtree:true});
+})();
