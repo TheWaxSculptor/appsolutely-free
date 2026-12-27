@@ -5,7 +5,7 @@ const { loadAll, root } = require('./scripts/load-all');
 
 const SITE = 'https://appsolutelyfree.com';
 const AWIN_AFFID = '2867391';
-const VERSION = '18';
+const VERSION = '27';
 
 async function main() {
   const { cardHtml, dealHtml, displayAdHtml, developerAdHtml, esc, CATEGORIES, categoryById } = await import('./card.mjs');
@@ -32,7 +32,7 @@ async function main() {
       <button type="button" class="btn-icon modal-close-btn" id="closeReportModalBtn" aria-label="Close dialog">✕</button>
     </div>
     <form id="reportForm" class="modal-body">
-      <p class="modal-lead">Help keep Appsolutely Free accurate. If pricing, licensing, or limitations have changed, let us know:</p>
+      <p class="modal-lead">FormSubmit sends your report and optional email to the site team. Leave out private details.</p>
       <div class="form-group">
         <label for="reportAppName">Software Alternative</label>
         <input type="text" id="reportAppName" class="form-input" readonly>
@@ -56,7 +56,7 @@ async function main() {
         <label for="reportEmail">Your email (optional, for follow-up)</label>
         <input type="email" id="reportEmail" class="form-input" placeholder="you@example.com">
       </div>
-      <div id="reportFeedback" class="report-feedback hidden"></div>
+      <div id="reportFeedback" role="status" class="report-feedback hidden"></div>
       <div class="modal-actions">
         <button type="button" class="btn btn-ghost" id="cancelReportBtn">Cancel</button>
         <button type="submit" class="btn btn-primary" id="submitReportBtn">Submit Report</button>
@@ -105,7 +105,7 @@ async function main() {
             reason: reason,
             details: details,
             reporterEmail: email || 'anonymous',
-            pageUrl: window.location.href,
+            pageUrl: (location.origin + location.pathname),
             timestamp: new Date().toISOString(),
             _subject: '[Appsolutely Free] Correction Report: ' + name,
             _captcha: 'false',
@@ -135,8 +135,8 @@ async function main() {
         if (fb) {
           fb.className = 'report-feedback error';
           var mailSubject = encodeURIComponent('[Appsolutely Free] Correction Report: ' + name);
-          var mailBody = encodeURIComponent('Software: ' + name + ' (' + id + ')\nReason: ' + reason + '\nDetails: ' + details + '\nURL: ' + window.location.href);
-          fb.innerHTML = '<p style="margin-bottom:0.35rem;"><strong>⚠️ Automated delivery could not be confirmed:</strong> ' + (err.message || 'Delivery error') + '</p><p style="font-size:0.84rem;margin-bottom:0.5rem;">Please send your report directly to our editorial inbox:</p><a href="mailto:support@appsolutelyfree.com?subject=' + mailSubject + '&body=' + mailBody + '" class="btn btn-secondary btn-sm" style="display:inline-block;">✉️ Email to support@appsolutelyfree.com ↗</a>';
+          var mailBody = encodeURIComponent('Software: ' + name + ' (' + id + ')\\nReason: ' + reason + '\\nDetails: ' + details + '\\nURL: ' + (location.origin + location.pathname));
+          fb.innerHTML = '<p style="margin-bottom:0.35rem;"><strong>⚠️ Automated delivery could not be confirmed:</strong> ' + 'Please try again.' + '</p><p style="font-size:0.84rem;margin-bottom:0.5rem;">Please send your report directly to our editorial inbox:</p><a href="mailto:support@appsolutelyfree.com?subject=' + mailSubject + '&body=' + mailBody + '" class="btn btn-secondary btn-sm" style="display:inline-block;">✉️ Email to support@appsolutelyfree.com ↗</a>';
         }
       }
     });
@@ -262,7 +262,7 @@ async function main() {
   <link rel="canonical" href="${canonical}">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="theme-color" content="#0a0f1e">
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💎</text></svg>">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>AF</text></svg>">
   <meta property="og:site_name" content="Appsolutely Free">
   <meta property="og:locale" content="en_US">
   <meta property="og:title" content="${esc(title)}">
@@ -280,39 +280,34 @@ async function main() {
   <meta name="twitter:description" content="${esc(description)}">
   <meta name="twitter:image" content="${image || 'https://appsolutelyfree.com/assets/screens/photopea.jpg'}">
   <link rel="stylesheet" href="/style.css?v=${VERSION}">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Outfit:wght@600;700;800;900&display=swap" rel="stylesheet">
+
+
+
   <link rel="alternate" type="text/markdown" href="${SITE}/llms.txt" title="LLM-friendly content index">
-  ${adNetworks.ethicalads && adNetworks.ethicalads.enabled ? '<script async src="https://media.ethicalads.io/media/client/ethicalads.min.js"></script>' : ''}
   <script type="application/ld+json">${JSON.stringify(jsonLd)}</script>
 <meta name="google-adsense-account" content="ca-pub-2161345131320461">
-  <script defer src="/publisher.js"></script>
-  <link rel="stylesheet" href="/discover.css">
+  <script defer src="/publisher.js?v=27"></script>
+
+<link rel="stylesheet" href="/discover.css?v=27">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 </head>`;
 
   const nav = `
-  <nav class="topbar" aria-label="Main">
-    <a class="brand" href="/">App<span>solutely</span> Free</a>
-    <div class="topbar-links">
-      <a href="/open-source.html">Open source</a>
-      <a href="/devices.html">Device builds</a>
-      <a href="/#categories">Categories</a>
-      <a href="/resources/">Resources</a>
-      <a href="/learning/">Learning</a>
-      <a href="/games/">Games</a>
-      <a href="/guides/">Guides</a>
-      <a href="/#calculatorSection">Calculator</a>
-      <a href="/about/">About</a>
-      <a href="/editorial-standards/">Editorial</a>
-      <a href="/contact/">Contact</a>
-      <a href="https://buymeacoffee.com/yishay" target="_blank" rel="noopener noreferrer" class="coffee-nav-btn" title="Support Yishay on Buy Me a Coffee">
-        <span class="coffee-icon" aria-hidden="true">☕</span>
-        <span>Buy a Coffee</span>
-      </a>
-      <form class="topbar-search" action="/" method="get" role="search"><input name="q" type="search" placeholder="Search apps…" aria-label="Search apps"></form>
-    </div>
-  </nav>`;
+  <a class="skip" href="#content">Skip to content</a><nav class="topbar masthead" aria-label="Main">
+<a class="brand" href="/">Appsolutely Free</a>
+<div class="topbar-links">
+<a href="/#categories">Apps</a><a href="/open-source.html">Open Source</a><a href="/devices.html">Devices</a><a href="/guides/">Guides</a>
+<a class="lookup" href="/#appSearch">Search</a>
+<button type="button" data-settings>Privacy</button><details class="sections"><summary aria-label="Menu"><i></i><span>Menu</span></summary>
+<div>
+<button type="button" data-settings>Privacy choices</button><button type="button" data-theme>Dark mode</button><a href="/contact/">Suggest an app</a>
+<a href="/#categories">All categories</a><a href="/open-source.html">Open Source</a>
+<a href="/devices.html">Device builds</a><a href="/guides/">Switching guides</a>
+<a href="/#creativeResources">Resources</a><a href="/#learningHub">Learning</a>
+<a href="/#freeGames">Games</a><a href="/#calculatorSection">Savings calculator</a>
+<a href="/about/">About</a><a href="/editorial-standards/">Editorial standards</a>
+<a href="/contact/">Contact</a><a href="https://buymeacoffee.com/yishay">Support the site</a>
+</div></details></div></nav>`;
 
   const footer = `
   <footer class="site-footer">
@@ -492,7 +487,7 @@ async function main() {
 <body>
   <div class="background-blobs"><div class="blob blob-1"></div><div class="blob blob-2"></div></div>
   ${nav}
-  <main class="container wide">
+  <main id="content" tabindex="-1" class="container wide">
     <p class="crumbs"><a href="/">Home</a> › ${cat ? `<a href="/category/${cat.id}/">${esc(cat.label)}</a> ›` : ''} ${esc(app.name)}</p>
     <header class="page-head">
       <h1>Free alternatives to <span class="grad">${esc(app.name)}</span></h1>
@@ -612,7 +607,7 @@ async function main() {
 <body>
   <div class="background-blobs"><div class="blob blob-1"></div><div class="blob blob-2"></div></div>
   ${nav}
-  <main class="container wide">
+  <main id="content" tabindex="-1" class="container wide">
     <p class="crumbs"><a href="/">Home</a> › ${esc(cat.label)}</p>
     <header class="page-head">
       <h1>${cat.emoji} Free <span class="grad">${esc(cat.label)}</span> Software</h1>
@@ -678,7 +673,7 @@ async function main() {
 <body>
   <div class="background-blobs"><div class="blob blob-1"></div><div class="blob blob-2"></div></div>
   ${nav}
-  <main class="container wide">
+  <main id="content" tabindex="-1" class="container wide">
     <p class="crumbs"><a href="/">Home</a> › About the Founder</p>
     
     <section class="founder-section" style="margin-top: 1.25rem;">
@@ -847,7 +842,7 @@ async function main() {
 <body>
   <div class="background-blobs"><div class="blob blob-1"></div><div class="blob blob-2"></div></div>
   ${nav}
-  <main class="container wide">
+  <main id="content" tabindex="-1" class="container wide">
     <p class="crumbs"><a href="/">Home</a> › Creative Resources</p>
     <header class="page-head">
       <span class="eyebrow blue">Commercial-Use Assets</span>
@@ -925,7 +920,7 @@ async function main() {
 <body>
   <div class="background-blobs"><div class="blob blob-1"></div><div class="blob blob-2"></div></div>
   ${nav}
-  <main class="container wide">
+  <main id="content" tabindex="-1" class="container wide">
     <p class="crumbs"><a href="/">Home</a> › Free Learning</p>
     <header class="page-head">
       <span class="eyebrow green">Zero Tuition · World-Class Knowledge</span>
@@ -997,7 +992,7 @@ async function main() {
 <body>
   <div class="background-blobs"><div class="blob blob-1"></div><div class="blob blob-2"></div></div>
   ${nav}
-  <main class="container wide">
+  <main id="content" tabindex="-1" class="container wide">
     <p class="crumbs"><a href="/">Home</a> › Free Games</p>
     <header class="page-head">
       <span class="eyebrow cyan">100% Free · Fair Play</span>
@@ -1088,7 +1083,7 @@ async function main() {
 <body>
   <div class="background-blobs"><div class="blob blob-1"></div><div class="blob blob-2"></div></div>
   ${nav}
-  <main class="container wide">
+  <main id="content" tabindex="-1" class="container wide">
     <p class="crumbs"><a href="/">Home</a> › Switching Guides</p>
     <header class="page-head">
       <span class="eyebrow amber">Migration Roadmaps</span>
@@ -1133,7 +1128,7 @@ async function main() {
 <body>
   <div class="background-blobs"><div class="blob blob-1"></div><div class="blob blob-2"></div></div>
   ${nav}
-  <main class="container" style="max-width: 860px;">
+  <main id="content" tabindex="-1" class="container" style="max-width: 860px;">
     <p class="crumbs"><a href="/">Home</a> › Editorial Standards</p>
     <header class="page-head" style="text-align: left; margin-bottom: 2rem;">
       <span class="eyebrow blue">Integrity &amp; Curation Methodology</span>
@@ -1205,7 +1200,7 @@ async function main() {
 <body>
   <div class="background-blobs"><div class="blob blob-1"></div><div class="blob blob-2"></div></div>
   ${nav}
-  <main class="container" style="max-width: 860px;">
+  <main id="content" tabindex="-1" class="container" style="max-width: 860px;">
     <p class="crumbs"><a href="/">Home</a> › Privacy Policy</p>
     <header class="page-head" style="text-align: left; margin-bottom: 2rem;">
       <span class="eyebrow green">Privacy &amp; Data Rights</span>
@@ -1226,12 +1221,12 @@ async function main() {
 
       <section>
         <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.35rem; margin-bottom: 0.6rem; color: #fff;">3. Advertising &amp; Affiliate Disclosure</h2>
-        <p>To fund server hosting, domain fees, and continuous editorial testing, this site offers optional Google AdSense ads (Google may use cookies and device identifiers for ad delivery and measurement, see <a href="https://policies.google.com/technologies/partner-sites">Google’s explanation</a>). You can change your choice using Ad settings in the footer. Appsolutely Free stores your choice in local storage and may participate in affiliate programs. When you click an external link to an optional paid provider, they may place a referral cookie subject to their privacy policy.</p>
+        <p>To fund server hosting, domain fees, and continuous editorial testing, this site offers optional Google AdSense ads (Google may use cookies and device identifiers for ad delivery and measurement, see <a href="https://policies.google.com/technologies/partner-sites">Google’s explanation</a>). You can change your choice using Privacy choices in the menu or footer. Appsolutely Free stores your choice in local storage and may participate in affiliate programs. When you click an external link to an optional paid provider, they may place a referral cookie subject to their privacy policy.</p>
       </section>
 
       <section>
         <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.35rem; margin-bottom: 0.6rem; color: #fff;">4. Correction Reports &amp; Contact</h2>
-        <p>When you submit a correction report or email us, any contact details you provide (such as your email address) are used solely to communicate regarding that specific report. We never add visitors to promotional marketing lists.</p>
+        <p>FormSubmit forwards reports to our team. YouTube connects when you load a device video. When you submit a correction report or email us, any contact details you provide (such as your email address) are used solely to communicate regarding that specific report. We never add visitors to promotional marketing lists.</p>
       </section>
     </article>
     ${adUnitBottom}
@@ -1267,7 +1262,7 @@ async function main() {
 <body>
   <div class="background-blobs"><div class="blob blob-1"></div><div class="blob blob-2"></div></div>
   ${nav}
-  <main class="container" style="max-width: 860px;">
+  <main id="content" tabindex="-1" class="container" style="max-width: 860px;">
     <p class="crumbs"><a href="/">Home</a> › Contact</p>
     <header class="page-head" style="text-align: left; margin-bottom: 2rem;">
       <span class="eyebrow amber">Get In Touch</span>

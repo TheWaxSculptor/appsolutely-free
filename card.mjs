@@ -73,9 +73,7 @@ export function cardHtml(alt, appsById = {}, opts = {}) {
   const shot = alt.screenshot
     ? `<div class="shot"><img class="shot-img" src="${base}${esc(alt.screenshot)}" alt="Screenshot of ${esc(alt.name)}" loading="lazy" width="800" height="500" onerror="this.style.display='none';this.parentNode.classList.add('no-shot')"></div>`
     : `<div class="shot no-shot"><span class="no-shot-label">${esc((alt.name || 'App').charAt(0))}</span></div>`;
-  const icon = alt.domain
-    ? `<img class="app-icon" src="https://www.google.com/s2/favicons?domain=${esc(alt.domain)}&sz=64" alt="" width="40" height="40" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'app-icon app-icon-fallback',textContent:'${initial}'}))">`
-    : `<span class="app-icon app-icon-fallback">${initial}</span>`;
+  const icon = `<span class="app-icon app-icon-fallback">${initial}</span>`;
   const repoBtn = alt.repo && alt.repo.url
     ? `<a class="btn btn-ghost" href="${esc(alt.repo.url)}" target="_blank" rel="noopener">Source code</a>`
     : '';

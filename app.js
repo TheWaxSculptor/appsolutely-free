@@ -1,5 +1,5 @@
 import db from './data.js?v=21';
-import { cardHtml, dealHtml, displayAdHtml, developerAdHtml, esc, CATEGORIES, PLATFORMS, formatStars } from './card.mjs?v=12';
+import { cardHtml, dealHtml, displayAdHtml, developerAdHtml, esc, CATEGORIES, PLATFORMS, formatStars } from './card.mjs?v=27';
 
 const appsById = Object.fromEntries(db.apps.map((a) => [a.id, a]));
 const altsById = Object.fromEntries(db.alternatives.map((a) => [a.id, a]));
@@ -60,18 +60,33 @@ const APP_PRICES = {
 const STACK_KEY = 'appsolutely_free_stack_v1';
 const USER_SUBS_KEY = 'appsolutely_user_subs_v1';
 
+const temporary = new Map();
+function readList(key) {
+  if (temporary.has(key)) return temporary.get(key);
+  try {
+    const list = JSON.parse(localStorage.getItem(key));
+    return Array.isArray(list) ? list : [];
+  } catch { return []; }
+}
+function writeList(key, list) {
+  try { localStorage.setItem(key, JSON.stringify(list)); temporary.delete(key); }
+  catch {
+    temporary.set(key, list);
+    showToast('Storage unavailable. Picks will last only on this page.');
+  }
+}
 function getStack() {
-  try { return JSON.parse(localStorage.getItem(STACK_KEY)) || []; } catch (e) { return []; }
+  return readList(STACK_KEY);
 }
 function setStack(list) {
-  localStorage.setItem(STACK_KEY, JSON.stringify(list));
+  writeList(STACK_KEY, list);
   updateStackUI();
 }
 function getUserSubs() {
-  try { return JSON.parse(localStorage.getItem(USER_SUBS_KEY)) || []; } catch (e) { return []; }
+  return readList(USER_SUBS_KEY);
 }
 function setUserSubs(list) {
-  localStorage.setItem(USER_SUBS_KEY, JSON.stringify(list));
+  writeList(USER_SUBS_KEY, list);
   updateStackUI();
   syncCalculatorSelections();
 }
@@ -118,7 +133,7 @@ function updateStackUI() {
       const items = stack.map((id) => altsById[id]).filter(Boolean);
       drawerBody.innerHTML = items.map((a) => `
         <div class="drawer-item">
-          <img class="drawer-icon" src="https://www.google.com/s2/favicons?domain=${esc(a.domain)}&sz=64" alt="" width="28" height="28" onerror="this.style.display='none'">
+
           <div class="drawer-item-info">
             <strong>${esc(a.name)}</strong>
             <small>${esc(a.cost_label || a.license || 'Free')}</small>
@@ -627,7 +642,7 @@ const showResults = (headerHtml, resultsList, { shouldScroll = false } = {}) => 
   updateStackUI();
 
   if (shouldScroll) {
-    resultsArea.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    resultsArea.scrollIntoView({ behavior: 'auto', block: 'start' });
   }
 };
 
@@ -793,7 +808,7 @@ function renderCalculator() {
 
   grid.addEventListener('change', () => {
     const checked = [...grid.querySelectorAll('input[type="checkbox"]:checked')].map((c) => c.value);
-    localStorage.setItem(USER_SUBS_KEY, JSON.stringify(checked));
+    writeList(USER_SUBS_KEY, checked);
     updateCalculatorTotal();
     updateStackUI();
   });
@@ -1048,7 +1063,7 @@ function handleSearch(query) {
   if (matchedGames.length) breakdown.push(`${matchedGames.length} ${matchedGames.length === 1 ? 'game' : 'games'}`);
   if (matchedGuides.length) breakdown.push(`${matchedGuides.length} ${matchedGuides.length === 1 ? 'guide' : 'guides'}`);
 
-  const sub = `${totalMatches} result${totalMatches === 1 ? '' : 's'} across ${breakdown.length} categorie${breakdown.length === 1 ? 'y' : 's'} (${breakdown.join(' · ')})`;
+  const sub = `${totalMatches} result${totalMatches === 1 ? '' : 's'} across ${breakdown.length} ${breakdown.length === 1 ? 'category' : 'categories'} (${breakdown.join(' · ')})`;
 
   resultsArea.innerHTML = `
     ${header(title, sub)}
@@ -1100,7 +1115,8 @@ if (searchClear) {
 
 // Press "/" anywhere to focus search
 window.addEventListener('keydown', (e) => {
-  if (e.key === '/' && document.activeElement !== searchInput && !['INPUT', 'TEXTAREA'].includes(document.activeElement.tagName)) {
+  if (document.querySelector('dialog[open]')) return;
+  if (e.key === '/' && !activeOverlay && !e.metaKey && !e.ctrlKey && !e.altKey && !e.target.isContentEditable && document.activeElement !== searchInput && !['INPUT', 'TEXTAREA'].includes(document.activeElement.tagName)) {
     e.preventDefault();
     searchInput.focus();
     searchInput.select();
@@ -1167,6 +1183,26 @@ const reportForm = document.getElementById('reportForm');
 const closeReportBtn = document.getElementById('closeReportModalBtn');
 const cancelReportBtn = document.getElementById('cancelReportBtn');
 
+let activeOverlay, returnTo;
+function enterOverlay(el, shade) {
+  returnTo = document.activeElement;
+  activeOverlay = el;
+  for (const child of document.body.children) {
+    if (![el,shade].includes(child) && !child.inert && child.id !== 'toastContainer') {
+      child.inert = true;
+      child.dataset.overlayInert = '';
+    }
+  }
+}
+function exitOverlay(el) {
+  if (activeOverlay !== el) return;
+  document.querySelectorAll('[data-overlay-inert]').forEach(child => {
+    child.inert = false;
+    delete child.dataset.overlayInert;
+  });
+  activeOverlay = null;
+  returnTo?.focus();
+}
 function openReportModal(id, name) {
   if (!reportModal) return;
   const nameInput = document.getElementById('reportAppName');
@@ -1183,12 +1219,14 @@ function openReportModal(id, name) {
     submitBtn.disabled = false;
     submitBtn.textContent = 'Submit Report';
   }
+  enterOverlay(reportModal, reportBackdrop);
   reportModal.classList.remove('hidden');
   reportBackdrop?.classList.remove('hidden');
   document.getElementById('reportDetails')?.focus();
 }
 
 function closeReportModal() {
+  exitOverlay(reportModal);
   reportModal?.classList.add('hidden');
   reportBackdrop?.classList.add('hidden');
   if (reportForm) reportForm.reset();
@@ -1227,7 +1265,7 @@ if (reportForm) {
           reason: reason,
           details: details,
           reporterEmail: email || 'anonymous',
-          pageUrl: window.location.href,
+          pageUrl: location.origin + location.pathname,
           timestamp: new Date().toISOString(),
           _subject: '[Appsolutely Free] Correction Report: ' + name,
           _captcha: 'false',
@@ -1238,11 +1276,7 @@ if (reportForm) {
       const data = await res.json().catch(() => ({}));
 
       if (res.ok && (data.success === true || data.success === 'true')) {
-        try {
-          const reports = JSON.parse(localStorage.getItem('appsolutely_reports_v1')) || [];
-          reports.push({ id, name, reason, details, email, timestamp: new Date().toISOString() });
-          localStorage.setItem('appsolutely_reports_v1', JSON.stringify(reports));
-        } catch (err) {}
+
 
         if (fb) {
           fb.className = 'report-feedback success';
@@ -1264,7 +1298,7 @@ if (reportForm) {
         `Issue / Reason: ${reason}\n` +
         `Details: ${details}\n` +
         `Reporter Email: ${email || 'Not provided'}\n` +
-        `Page: ${window.location.href}`
+        `Page: ${location.origin + location.pathname}`
       );
       const mailtoUrl = `mailto:support@appsolutelyfree.com?subject=${mailtoSub}&body=${mailtoBody}`;
 
@@ -1288,11 +1322,14 @@ const drawer = document.getElementById('stackDrawer');
 const backdrop = document.getElementById('drawerBackdrop');
 function openDrawer() {
   updateStackUI();
+  enterOverlay(drawer, backdrop);
   drawer?.classList.remove('hidden');
   backdrop?.classList.remove('hidden');
+  document.getElementById('closeDrawerBtn')?.focus();
   document.body.style.overflow = 'hidden';
 }
 function closeDrawer() {
+  exitOverlay(drawer);
   drawer?.classList.add('hidden');
   backdrop?.classList.add('hidden');
   document.body.style.overflow = '';
@@ -1370,7 +1407,7 @@ document.querySelectorAll('.topbar-links a[href^="#"]').forEach((link) => {
         e.preventDefault();
         history.pushState(null, null, `#${targetId}`);
         requestAnimationFrame(() => {
-          targetEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          targetEl.scrollIntoView({ behavior: 'auto', block: 'start' });
         });
       }
     }

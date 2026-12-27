@@ -2653,3 +2653,12 @@ img, svg, video, canvas, iframe {
   .category-grid,
   .calc-grid { grid-template-columns: 1fr; }
 }
+
+/* Legacy pages keep a wrapping navigation until their next rebuild. */
+nav.topbar:not(.masthead){flex-wrap:wrap;position:relative}
+nav.topbar:not(.masthead) .topbar-links{flex-wrap:wrap;overflow:visible;white-space:normal;gap:8px 16px}
+.skip{position:fixed;top:-200px;left:1rem;z-index:9999;background:white;color:black;padding:12px}
+.skip:focus{top:8px}
+html{scroll-padding-top:82px}
+body :focus-visible{outline:3px solid #126bea!important;outline-offset:2px;box-shadow:0 0 0 2px white!important}
+@media(prefers-reduced-motion:reduce){html,body *,body *::before,body *::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
